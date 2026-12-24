@@ -1,25 +1,24 @@
 export const COLORS = {
   // Surface fill
-  BACKGROUND: '#0D0908',
-  PURPLE_SUBTLE: '#27262C',
-  PURPLE_HOVER: '#33323C',
-  GREEN_SUBTLE: '#292E26',
-  GREEN_HOVER: '#3C4436',
+  // BACKGROUND is also set in index.html, which can't read these tokens
+  BACKGROUND: '#0C111D',
+  SURFACE: '#131A2A',
+  SURFACE_HOVER: '#1B253B',
 
   // Text
-  TEXT: '#FFFFFF',
-  TEXT_SUBTLE: '#BCBCBC',
+  TEXT: '#EEF1F8',
+  TEXT_SUBTLE: '#A3AEC4',
+  ACCENT: '#8FB4FF',
 
   // Borders
-  BORDER_SUBTLE: '#3E3E3E',
-  BORDER_HOVER: '#D2D2D2',
-
-  CONTAINER_BORDER_SUBTLE: '#3E3E3E',
+  BORDER: '#29344B',
+  BORDER_HOVER: '#4C6190',
 
   IMG_BG: '#F9F6EE',
 };
 
 export const SIZES = {
+  BREAK_XL: '1160px',
   BREAK_LG: '1080px',
   BREAK_MD: '800px',
   BREAK_SM: '600px',
@@ -31,17 +30,23 @@ export const SIZES = {
 
   MAX_WIDTH: '640px',
 
+  // Page sides: 40px, growing once the page is wider than 1500px plus margins
+  PAGE_MARGIN: 'max(40px, calc((100vw - 1500px) / 2))',
+
+  // Space above a section after jumping to it, leaving room for the sticky nav
+  SCROLL_MARGIN: '92px',
+
   BORDER_RADIUS: '8px',
 };
 
 export const FONTS = {
-  SANS: "'Radio Canada', Helvetica Neue, Helvetica, sans-serif",
+  SANS: "'Instrument Sans', Helvetica Neue, Helvetica, sans-serif",
   SERIF: "'Instrument Serif', 'Georgia', 'Palatino', serif",
   MONO: "'DM Mono', monospace",
 };
 
 export const FONT_SIZE = {
-  TITLE: '56px',
+  TITLE: '60px',
   SUBTITLE: '44px',
   SECTION_HEAD: '40px',
   BODY: '18px',
@@ -50,6 +55,8 @@ export const FONT_SIZE = {
 };
 
 export const PATHS = {
+  WORK: '/#work',
+  RESUME: '/Joseph_Wang_Resume.pdf',
   WORKFLOW_PLAN: '/workflow-plan-mode',
   RUN_AGENT: '/run-agent-action',
   THIRD_PARTY_TRIGGER: '/third-party-triggers',

@@ -1,0 +1,64 @@
+import React, { useState } from 'react';
+import styled from 'styled-components';
+
+import Lightbox from './Lightbox';
+import { COLORS } from '../../tokens';
+
+export const Image = styled.img`
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+
+  background-color: ${COLORS.IMG_BG};
+`;
+
+const OpenButton = styled.button`
+  display: block;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: none;
+  cursor: zoom-in;
+  /* The image zooms inside its frame, so nothing around it moves */
+  overflow: hidden;
+
+  ${Image} {
+    transition: transform 300ms ease-out;
+  }
+
+  /* Touch screens can leave the hover style stuck on after a tap */
+  @media (hover: hover) {
+    &:hover ${Image} {
+      transform: scale(1.03);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    ${Image} {
+      transition: none;
+    }
+  }
+`;
+
+// An image that opens in a lightbox when clicked
+const CaseStudyImage = ({ src, alt = '' }) => {
+  const [isOpen, setIsOpen] = useState(false);
+
+  return (
+    <>
+      <OpenButton
+        type="button"
+        aria-label={alt ? `Enlarge image: ${alt}` : 'Enlarge image'}
+        aria-haspopup="dialog"
+        onClick={() => setIsOpen(true)}
+      >
+        <Image src={src} alt="" />
+      </OpenButton>
+      {isOpen && (
+        <Lightbox src={src} alt={alt} onClose={() => setIsOpen(false)} />
+      )}
+    </>
+  );
+};
+
+export default CaseStudyImage;

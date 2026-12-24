@@ -9,7 +9,18 @@ body {
   margin: 0;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: #0D0908;
+  background: #0c111d;
+}
+
+/* Full-width backgrounds use 100vw, which includes the scrollbar */
+html,
+body {
+  overflow-x: clip;
+}
+
+/* Keeps the page still while the image lightbox is open */
+html:has(dialog[open]) {
+  overflow: hidden;
 }
 
 button {
