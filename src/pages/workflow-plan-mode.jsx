@@ -1,16 +1,13 @@
 import React from 'react';
-import styled from 'styled-components';
 
 import Layout from '../components/Layout';
 import SEO from '../components/Seo';
 
-import CaseStudyHeroHero from '../components/case-study/CaseStudyHero';
-import H2 from '../elements/H2';
 import P from '../elements/P';
+import CaseStudyBody from '../components/case-study/CaseStudyBody';
 import CaseStudySection from '../components/case-study/CaseStudySection';
 import CaseStudyImage from '../components/case-study/CaseStudyImage';
 import TldrBanner from '../components/case-study/TldrBanner';
-import CaseStudyTopNav from '../components/case-study/CaseStudyTopNav';
 import { PATHS } from '../tokens';
 
 import heroImg from '../images/plan-mode/PlanModeHero.png';
@@ -25,44 +22,34 @@ import interactiveContext from '../images/plan-mode/interactivemode-selection-co
 import interactiveLoaderNode from '../images/plan-mode/interactivemode-loader-node.png';
 import interactiveCreated from '../images/plan-mode/interactivemode-create.png';
 
-const SectionWrapper = styled.div`
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 80px;
-`;
-
 const WorkflowPlanModePage = () => (
   <Layout>
     <SEO title="Conversational building of agentic automation" />
-    <CaseStudyTopNav nextPath={PATHS.RUN_AGENT} />
-    <SectionWrapper>
-      <CaseStudyHeroHero
-        title="Conversational building of agentic automation"
-        company="HubSpot"
-        role="Senior Product Designer"
-        timeframe="Q3 2026"
-        image={heroImg}
-        bannerSlot={
-          <TldrBanner>
-            <P>
-              I led design for a conversational building experience to help
-              users create and manage their automations with AI, aimed at making
-              it easier for users to build automations in general, while
-              maintaining trust in this new technology.
-            </P>
-            <P>
-              This led to an increase of AI adoption, going from 45% of active
-              portals using AI to build their workflow to 75% after this change,
-              leading to 70% of all new automations being created with AI. This
-              was all done while maintaining an average CSAT of 73%.
-            </P>
-          </TldrBanner>
-        }
-      />
-
-      <CaseStudySection>
-        <H2>Background</H2>
+    <CaseStudyBody
+      title="Conversational building of agentic automation"
+      company="HubSpot"
+      role="Senior Product Designer"
+      timeframe="Q3 2026"
+      image={heroImg}
+      bannerSlot={
+        <TldrBanner>
+          <P>
+            I led design for a conversational building experience to help users
+            create and manage their automations with AI, aimed at making it
+            easier for users to build automations in general, while maintaining
+            trust in this new technology.
+          </P>
+          <P>
+            This led to an increase of AI adoption, going from 45% of active
+            portals using AI to build their workflow to 75% after this change,
+            leading to 70% of all new automations being created with AI. This
+            was all done while maintaining an average CSAT of 73%.
+          </P>
+        </TldrBanner>
+      }
+      nextPath={PATHS.RUN_AGENT}
+    >
+      <CaseStudySection title="Background">
         <P>
           In 2026 the Automation Product Group at HubSpot was reimagining what
           automation could look like inside of HubSpot. With the rise of AI and
@@ -78,8 +65,7 @@ const WorkflowPlanModePage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Problem</H2>
+      <CaseStudySection title="Problem">
         <P>
           One thing the team learned from our history with building the
           Workflows tool was that automation takes some time for customers to
@@ -107,8 +93,7 @@ const WorkflowPlanModePage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Planning the automation</H2>
+      <CaseStudySection title="Planning the automation">
         <P>
           To solve those problems, I started with a vision of customers being
           able to get started from natural language, stating in plain language
@@ -155,8 +140,7 @@ const WorkflowPlanModePage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Designing for trust</H2>
+      <CaseStudySection title="Designing for trust">
         <P>
           One thing I had strong conviction for is that we didn’t want Breeze to
           just go off and build whatever the user said at face value. Past
@@ -235,8 +219,7 @@ const WorkflowPlanModePage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Bringing the customer along the building process</H2>
+      <CaseStudySection title="Bringing the customer along the building process">
         <P>
           I felt it was important we didn’t abandon the user once we built that
           first version of the automation for them. I knew testing is an
@@ -277,8 +260,7 @@ const WorkflowPlanModePage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Canvas interactions</H2>
+      <CaseStudySection title="Canvas interactions">
         <P>
           As a final step to polish this experience, I designed some new
           interactions within the workflow canvas to aid in the utilization of
@@ -337,8 +319,7 @@ const WorkflowPlanModePage = () => (
         <CaseStudyImage src={interactiveCreated} />
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Impact</H2>
+      <CaseStudySection title="Impact">
         <P>
           The end result was a notable shift in how customers were building
           their new automations. Prior to this work we saw around 45% of active
@@ -358,7 +339,7 @@ const WorkflowPlanModePage = () => (
           of the highest rated Breeze tools across the product.
         </P>
       </CaseStudySection>
-    </SectionWrapper>
+    </CaseStudyBody>
   </Layout>
 );
 

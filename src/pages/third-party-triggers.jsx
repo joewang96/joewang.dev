@@ -1,16 +1,13 @@
 import React from 'react';
-import styled from 'styled-components';
 
 import Layout from '../components/Layout';
 import SEO from '../components/Seo';
 
-import CaseStudyHeroHero from '../components/case-study/CaseStudyHero';
-import H2 from '../elements/H2';
 import P from '../elements/P';
+import CaseStudyBody from '../components/case-study/CaseStudyBody';
 import CaseStudySection from '../components/case-study/CaseStudySection';
 import CaseStudyImage from '../components/case-study/CaseStudyImage';
 import TldrBanner from '../components/case-study/TldrBanner';
-import CaseStudyTopNav from '../components/case-study/CaseStudyTopNav';
 import { PATHS } from '../tokens';
 
 import heroImg from '../images/triggers/TriggerHero.png';
@@ -28,42 +25,32 @@ import sheetManage4 from '../images/triggers/googlesheets-managedata-4.png';
 import triggerSpecSheet from '../images/triggers/AccountConnect_SpecSheet.png';
 import triggerApiKey from '../images/triggers/AppTrigger_API_Key_2.png';
 
-const SectionWrapper = styled.div`
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 80px;
-`;
-
 const ThirdPartyTriggerPage = () => (
   <Layout>
     <SEO title="Third party triggers for HubSpot workflows" />
-    <CaseStudyTopNav nextPath={PATHS.ACTION_BUILDER} />
-    <SectionWrapper>
-      <CaseStudyHeroHero
-        title="Third party triggers for HubSpot workflows"
-        company="HubSpot"
-        role="Senior Product Designer"
-        timeframe="Q2 2026"
-        image={heroImg}
-        bannerSlot={
-          <TldrBanner>
-            <P>
-              I led design for how the Automation Product Group at HubSpot could
-              support third-party triggers, considering different auth flows and
-              how users would be able to use their data within the workflow.
-            </P>
-            <P>
-              This led to over 120 third-party apps supporting workflow triggers
-              and 10% of workflows in our new builder for Agent Hub using
-              third-party triggers.
-            </P>
-          </TldrBanner>
-        }
-      />
-
-      <CaseStudySection>
-        <H2>Background</H2>
+    <CaseStudyBody
+      title="Third party triggers for HubSpot workflows"
+      company="HubSpot"
+      role="Product Designer"
+      timeframe="Q1 2026"
+      image={heroImg}
+      bannerSlot={
+        <TldrBanner>
+          <P>
+            I led design for how the Automation Product Group at HubSpot could
+            support third-party triggers, considering different auth flows and
+            how users would be able to use their data within the workflow.
+          </P>
+          <P>
+            This led to over 120 third-party apps supporting workflow triggers
+            and 10% of workflows in our new builder for Agent Hub using
+            third-party triggers.
+          </P>
+        </TldrBanner>
+      }
+      nextPath={PATHS.ACTION_BUILDER}
+    >
+      <CaseStudySection title="Background">
         <P>
           In 2026 the Automation Product Group at HubSpot was reimagining what
           automation could look like inside of HubSpot. We were building a brand
@@ -80,8 +67,7 @@ const ThirdPartyTriggerPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Problem</H2>
+      <CaseStudySection title="Problem">
         <P>
           Up until this point, the Workflows tool was built around automating
           the data that lives inside of HubSpot. It did a good job at letting
@@ -109,8 +95,7 @@ const ThirdPartyTriggerPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>In-context discovery</H2>
+      <CaseStudySection title="In-context discovery">
         <P>
           HubSpot has a large App Marketplace where various integrations are
           displayed to the customer that they can install in their portal. While
@@ -146,8 +131,7 @@ const ThirdPartyTriggerPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Quick and easy authentication</H2>
+      <CaseStudySection title="Quick and easy authentication">
         <P>
           Once the user finds the trigger they want to use, the next step will
           be connecting their account. Connected apps in HubSpot are managed in
@@ -213,8 +197,7 @@ const ThirdPartyTriggerPage = () => (
         <CaseStudyImage src={triggerApiKey} />
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Designing for dynamic data structures</H2>
+      <CaseStudySection title="Designing for dynamic data structures">
         <P>
           “Sheet-like apps”, such as Google Sheets or Airtable, posed an
           interesting problem where there is no predefined data schema, such as
@@ -247,9 +230,7 @@ const ThirdPartyTriggerPage = () => (
         <CaseStudyImage src={triggerConfigured} />
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Managing spreadsheet data over time</H2>
-
+      <CaseStudySection title="Managing spreadsheet data over time">
         <P>
           Once we had these designs in place and built out, we began testing
           with customers as part of an alpha experience, before a broader public
@@ -298,8 +279,7 @@ const ThirdPartyTriggerPage = () => (
         <CaseStudyImage src={sheetManage4} />
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Impact</H2>
+      <CaseStudySection title="Impact">
         <P>
           Once we hit public beta in July 2026 we saw{' '}
           <strong>
@@ -320,7 +300,7 @@ const ThirdPartyTriggerPage = () => (
           users and focus on improvements to that part of the flow.
         </P>
       </CaseStudySection>
-    </SectionWrapper>
+    </CaseStudyBody>
   </Layout>
 );
 

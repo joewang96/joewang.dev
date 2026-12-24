@@ -6,7 +6,7 @@ import P from '../../elements/P';
 
 const Header = styled(P)`
   color: ${COLORS.TEXT};
-  font-weight: 500;
+  font-weight: 600;
 `;
 
 const Body = styled.div`
@@ -26,10 +26,10 @@ const Wrapper = styled.div`
 
   gap: 8px;
 
-  background: #2f2723;
+  background: ${COLORS.SURFACE};
 
   padding: 12px 16px;
-  border: 1px solid #564035;
+  border: 1px solid ${COLORS.ACCENT};
   border-radius: ${SIZES.BORDER_RADIUS};
 `;
 

@@ -13,19 +13,19 @@ const Button = styled.button`
   align-items: center;
   gap: 6px;
   text-decoration: none;
-  color: ${COLORS.TEXT_SUBTLE};
-  background: ${COLORS.GREEN_SUBTLE};
+  color: ${COLORS.ACCENT};
+  background: ${COLORS.SURFACE};
   padding: 4px 10px;
   font-size: ${FONT_SIZE.XS};
   font-weight: 500;
   font-family: ${FONTS.MONO};
-  border: 1px solid ${COLORS.BORDER_SUBTLE};
+  border: 1px solid ${COLORS.BORDER};
   border-radius: ${SIZES.BORDER_RADIUS};
   transition: all 200ms ease-in-out;
 
   &:hover {
     color: ${COLORS.TEXT};
-    background: ${COLORS.GREEN_HOVER};
+    background: ${COLORS.SURFACE_HOVER};
     border-color: ${COLORS.BORDER_HOVER};
   }
 `;

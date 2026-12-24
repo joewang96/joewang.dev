@@ -7,7 +7,7 @@ import P from '../elements/P';
 import ItalicSubtitle from '../elements/ItalicSubtitle';
 import EmailButton from './EmailButton';
 
-import { SIZES } from '../tokens';
+import { PATHS, SIZES } from '../tokens';
 
 const Body = styled.div`
   text-align: left;
@@ -29,7 +29,7 @@ const ActionContainer = styled.div`
 
 const Wrapper = styled.div`
   position: relative;
-  margin-top: 120px;
+  margin-top: 73px;
 
   width: 100%;
   display: flex;
@@ -41,7 +41,7 @@ const Wrapper = styled.div`
   }
 
   @media (max-width: ${SIZES.BREAK_SM}) {
-    margin-top: 80px;
+    margin-top: 56px;
   }
 `;
 
@@ -73,6 +73,9 @@ const Hero = () => (
         target="_blank"
       >
         LinkedIn
+      </ButtonLink>
+      <ButtonLink href={PATHS.RESUME} target="_blank">
+        Résumé
       </ButtonLink>
       <EmailButton>Email</EmailButton>
     </ActionContainer>

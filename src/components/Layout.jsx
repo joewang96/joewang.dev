@@ -2,6 +2,7 @@ import React from 'react';
 import styled from 'styled-components';
 
 import './layout.css';
+import Header from './Header';
 import Footer from './Footer';
 import { SIZES } from '../tokens';
 
@@ -10,7 +11,7 @@ const Main = styled.main``;
 const Content = styled.div`
   opacity: ${({ $mounted }) => ($mounted ? 1 : 0)};
   transition: 500ms opacity ease-in-out;
-  padding: 0 60px;
+  padding: 0 40px;
   max-width: ${SIZES.MAX_WIDTH};
   margin: 0 auto;
 
@@ -39,10 +40,13 @@ class Layout extends React.Component {
     const { children } = this.props;
     const { mounted } = this.state;
     return (
-      <Content $mounted={mounted}>
-        <Main>{children}</Main>
-        <Footer />
-      </Content>
+      <>
+        <Header />
+        <Content $mounted={mounted}>
+          <Main>{children}</Main>
+          <Footer />
+        </Content>
+      </>
     );
   }
 }

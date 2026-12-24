@@ -1,16 +1,13 @@
 import React from 'react';
-import styled from 'styled-components';
 
 import Layout from '../components/Layout';
 import SEO from '../components/Seo';
 
-import CaseStudyHeroHero from '../components/case-study/CaseStudyHero';
-import H2 from '../elements/H2';
 import P from '../elements/P';
+import CaseStudyBody from '../components/case-study/CaseStudyBody';
 import CaseStudySection from '../components/case-study/CaseStudySection';
 import CaseStudyImage from '../components/case-study/CaseStudyImage';
 import TldrBanner from '../components/case-study/TldrBanner';
-import CaseStudyTopNav from '../components/case-study/CaseStudyTopNav';
 import { PATHS } from '../tokens';
 
 import heroImg from '../images/action-builder/CABHero.png';
@@ -27,44 +24,34 @@ import CAB_LLM_Module from '../images/action-builder/CAB_LLM_Module.png';
 import CAB_Header_Spec from '../images/action-builder/CAB_Header_Spec.png';
 import CAB_Table from '../images/action-builder/CAB_Table.png';
 
-const SectionWrapper = styled.div`
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 80px;
-`;
-
 const ActionBuilderPage = () => (
   <Layout>
     <SEO title="Developer tooling for an automation platform" />
-    <CaseStudyTopNav nextPath={PATHS.WORKFLOW_PLAN} />
-    <SectionWrapper>
-      <CaseStudyHeroHero
-        title="Developer tooling for an automation platform"
-        company="HubSpot"
-        role="Product Designer"
-        timeframe="2024 - 2025"
-        image={heroImg}
-        bannerSlot={
-          <TldrBanner>
-            <P>
-              I led work on HubSpot’s internal developer tool for building and
-              managing custom workflow actions, serving as the sole designer
-              responsible for that system.
-            </P>
-            <P>
-              My work enabled the extension of our platform, leading to
-              consistent YoY growth of action usage and allowing us to deliver
-              agent skills for INBOUND 2025, ensuring the launch of Agent Studio
-              included 55 high quality skills with usage topping out at 3M
-              executions within the first month of release.
-            </P>
-          </TldrBanner>
-        }
-      />
-
-      <CaseStudySection>
-        <H2>Background</H2>
+    <CaseStudyBody
+      title="Developer tooling for an automation platform"
+      company="HubSpot"
+      role="Product Designer"
+      timeframe="2024 - 2025"
+      image={heroImg}
+      bannerSlot={
+        <TldrBanner>
+          <P>
+            I led work on HubSpot’s internal developer tool for building and
+            managing custom workflow actions, serving as the sole designer
+            responsible for that system.
+          </P>
+          <P>
+            My work enabled the extension of our platform, leading to consistent
+            YoY growth of action usage and allowing us to deliver agent skills
+            for INBOUND 2025, ensuring the launch of Agent Studio included 55
+            high quality skills with usage topping out at 3M executions within
+            the first month of release.
+          </P>
+        </TldrBanner>
+      }
+      nextPath={PATHS.WORKFLOW_PLAN}
+    >
+      <CaseStudySection title="Background">
         <P>
           While working on the Automation Extension team, I was the sole
           designer responsible for the “Custom Action Builder” (CAB), an
@@ -76,8 +63,7 @@ const ActionBuilderPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>How it works</H2>
+      <CaseStudySection title="How it works">
         <P>
           Custom actions are defined as a JSON object, controlling fields like
           name, what inputs to render, and what outputs to expect. Backend
@@ -95,8 +81,7 @@ const ActionBuilderPage = () => (
         <CaseStudyImage src={CAB_AddInputs} />
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Designing a review and publish lifecycle</H2>
+      <CaseStudySection title="Designing a review and publish lifecycle">
         <P>
           When I first became owner of the CAB in 2024, the initial overview
           page looked a little like the image shown below. It outlined the
@@ -144,9 +129,7 @@ const ActionBuilderPage = () => (
         <CaseStudyImage src={CAB_ReviewPanel} />
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Supporting a new platform use case</H2>
-
+      <CaseStudySection title="Supporting a new platform use case">
         <P>
           During 2025 the needs of the automation platform shifted; HubSpot was
           planning to launch Agent Studio in a few months as part of their big
@@ -171,9 +154,7 @@ const ActionBuilderPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Designing for platform extensibility</H2>
-
+      <CaseStudySection title="Designing for platform extensibility">
         <P>
           Starting off, I began thinking of how we could better design our
           platform to be more extensible without needing to have all data live
@@ -210,9 +191,7 @@ const ActionBuilderPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Expanding the custom action definition</H2>
-
+      <CaseStudySection title="Expanding the custom action definition">
         <P>
           After having a high level framework for what we’d need the platform to
           handle, I shifted focus to the details of what we’d need our current
@@ -261,9 +240,7 @@ const ActionBuilderPage = () => (
         <CaseStudyImage src={CAB_ClientApp_2} />
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Finishing touches</H2>
-
+      <CaseStudySection title="Finishing touches">
         <P>
           With the main complexity of unifying the action definition handled by
           client apps, I worked on final touches to polish up the experience of
@@ -317,9 +294,7 @@ const ActionBuilderPage = () => (
         <CaseStudyImage src={CAB_Table} />
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Impact</H2>
-
+      <CaseStudySection title="Impact">
         <P>
           The work done to incorporate agent skills into our automation platform
           led to us being able to deliver a wide suite of agent skills at
@@ -345,7 +320,7 @@ const ActionBuilderPage = () => (
           .
         </P>
       </CaseStudySection>
-    </SectionWrapper>
+    </CaseStudyBody>
   </Layout>
 );
 

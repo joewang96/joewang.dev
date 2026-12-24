@@ -14,7 +14,7 @@ const JobWrapper = styled.div`
   padding: 16px 0px;
 
   &:not(:last-child) {
-    border-bottom: 1px solid ${COLORS.CONTAINER_BORDER_SUBTLE};
+    border-bottom: 1px solid ${COLORS.BORDER};
   }
 
   @media (max-width: ${SIZES.BREAK_XS}) {
@@ -27,7 +27,7 @@ const JobTitle = styled(P)`
   margin: 0;
   margin-bottom: 2px;
 
-  font-weight: 500;
+  font-weight: 600;
   color: ${COLORS.TEXT};
 `;
 
@@ -114,22 +114,22 @@ const WorkSection = () => (
         title="Associate Product Designer"
         team="Automation"
         company="HubSpot"
-        start="2023"
+        start="2022"
         end="2024"
       />
       <JobItem
         title="Senior Software Engineer"
         team="Design Systems"
         company="HubSpot"
-        start="2022"
-        end="2023"
+        start="2021"
+        end="2022"
       />
       <JobItem
         title="Software Engineer"
         team="Design Systems"
         company="HubSpot"
         start="2020"
-        end="2022"
+        end="2021"
       />
     </JobList>
   </Wrapper>

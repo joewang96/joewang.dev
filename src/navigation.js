@@ -18,13 +18,27 @@ function subscribe(listener) {
 const getPathname = () => window.location.pathname;
 
 export function navigate(href) {
-  if (href !== getPathname()) {
-    window.history.pushState(null, '', href);
+  const url = new URL(href, window.location.href);
+  const isSamePage = url.pathname === getPathname();
+
+  if (url.href !== window.location.href) {
+    window.history.pushState(null, '', url);
     notify();
   }
-  window.scrollTo(0, 0);
-  // Move keyboard and screen reader focus to the new page
-  document.getElementById('root').focus({ preventScroll: true });
+
+  // Links like "/#work" go to that section, all others to the top of the page.
+  // Keyboard and screen reader focus moves there too.
+  const section = url.hash && document.getElementById(url.hash.slice(1));
+  if (section) {
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    section.scrollIntoView({
+      behavior: isSamePage && !reduceMotion ? 'smooth' : 'instant',
+    });
+    section.focus({ preventScroll: true });
+  } else {
+    window.scrollTo(0, 0);
+    document.getElementById('root').focus({ preventScroll: true });
+  }
 }
 
 export const usePathname = () =>

@@ -1,13 +1,7 @@
 import { createRoot, hydrateRoot } from 'react-dom/client';
-import { usePathname } from './navigation';
-import { getPage } from './routes';
+import App from './App';
 
-// Swaps the page when the URL changes, without a full page load
-function App() {
-  const Page = getPage(usePathname());
-  return <Page />;
-}
-
+// Keep components out of this file: live reload would start the app twice
 const root = document.getElementById('root');
 
 if (root.firstElementChild) {

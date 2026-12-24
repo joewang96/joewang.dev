@@ -1,16 +1,13 @@
 import React from 'react';
-import styled from 'styled-components';
 
 import Layout from '../components/Layout';
 import SEO from '../components/Seo';
 
-import CaseStudyHeroHero from '../components/case-study/CaseStudyHero';
-import H2 from '../elements/H2';
 import P from '../elements/P';
+import CaseStudyBody from '../components/case-study/CaseStudyBody';
 import CaseStudySection from '../components/case-study/CaseStudySection';
 import CaseStudyImage from '../components/case-study/CaseStudyImage';
 import TldrBanner from '../components/case-study/TldrBanner';
-import CaseStudyTopNav from '../components/case-study/CaseStudyTopNav';
 import { PATHS } from '../tokens';
 
 import heroImg from '../images/run-agent/RunAgentHero.png';
@@ -29,44 +26,34 @@ import agentBuilderOutput1 from '../images/run-agent/AgentBuilder_Outputs_1.png'
 import agentBuilderOutput2 from '../images/run-agent/AgentBuilder_Outputs_2.png';
 import agentBuilderOutput3 from '../images/run-agent/AgentBuilder_Outputs_3.png';
 
-const SectionWrapper = styled.div`
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 80px;
-`;
-
 const RunAgentPage = () => (
   <Layout>
     <SEO title="Run agent workflow action" />
-    <CaseStudyTopNav nextPath={PATHS.THIRD_PARTY_TRIGGER} />
-    <SectionWrapper>
-      <CaseStudyHeroHero
-        title="Run agent workflow action"
-        company="HubSpot"
-        role="Product Designer"
-        timeframe="Q4 2025"
-        image={heroImg}
-        bannerSlot={
-          <TldrBanner>
-            <P>
-              I led design for agent orchestration within HubSpot workflows,
-              utilizing rapid customer feedback to quickly iterate on an initial
-              MVP alongside my engineering team and shape how data would pass
-              between agents and the workflow.
-            </P>
-            <P>
-              My changes resonated with customers, leading to steady growth in
-              agent usage in the months following the update and paving the way
-              for 10% of new workflows using agents during the launch of our new
-              agentic automation builder.
-            </P>
-          </TldrBanner>
-        }
-      />
-
-      <CaseStudySection>
-        <H2>Background</H2>
+    <CaseStudyBody
+      title="Run agent workflow action"
+      company="HubSpot"
+      role="Product Designer"
+      timeframe="Q4 2025"
+      image={heroImg}
+      bannerSlot={
+        <TldrBanner>
+          <P>
+            I led design for agent orchestration within HubSpot workflows,
+            utilizing rapid customer feedback to quickly iterate on an initial
+            MVP alongside my engineering team and shape how data would pass
+            between agents and the workflow.
+          </P>
+          <P>
+            My changes resonated with customers, leading to steady growth in
+            agent usage in the months following the update and paving the way
+            for 10% of new workflows using agents during the launch of our new
+            agentic automation builder.
+          </P>
+        </TldrBanner>
+      }
+      nextPath={PATHS.THIRD_PARTY_TRIGGER}
+    >
+      <CaseStudySection title="Background">
         <P>
           In September 2025, HubSpot launched Agent Studio into public beta
           during their annual INBOUND conference. This release would allow
@@ -75,8 +62,7 @@ const RunAgentPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Problem</H2>
+      <CaseStudySection title="Problem">
         <P>
           Adoption and usage of custom agents was fairly low after the public
           beta release. Customers were able to run their agents manually and
@@ -100,8 +86,7 @@ const RunAgentPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Initial proof of concept</H2>
+      <CaseStudySection title="Initial proof of concept">
         <P>
           Before joining this project, the engineering team had spun up an
           initial proof of concept (POC) version of the action to start working
@@ -131,9 +116,7 @@ const RunAgentPage = () => (
         <CaseStudyImage src={pocImg3} />
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Research approach</H2>
-
+      <CaseStudySection title="Research approach">
         <P>
           Going into the user research sessions, I had three main objectives I
           wanted to focus on:
@@ -177,8 +160,7 @@ const RunAgentPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Research takeaways</H2>
+      <CaseStudySection title="Research takeaways">
         <P>
           After the first round of interviewing customers two main takeaways
           emerged:
@@ -216,9 +198,7 @@ const RunAgentPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>First iteration and validation</H2>
-
+      <CaseStudySection title="First iteration and validation">
         <P>
           Based on the research I went ahead and made a round of revisions to
           the Run agent action. I cleaned up the UI of the action heavily,
@@ -252,9 +232,7 @@ const RunAgentPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Exploring outputs on the agent definition</H2>
-
+      <CaseStudySection title="Exploring outputs on the agent definition">
         <P>
           As an alternative option to the current design direction, I explored
           what it could look like to have structured outputs be a native concept
@@ -298,8 +276,7 @@ const RunAgentPage = () => (
         </P>
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Final solution</H2>
+      <CaseStudySection title="Final solution">
         <P>
           To address complexity with the output step, I simplified it by having
           the user choose what they’d expect in the agent’s response: either a
@@ -365,8 +342,7 @@ const RunAgentPage = () => (
         <CaseStudyImage src={runAgentOutputsConfig} />
       </CaseStudySection>
 
-      <CaseStudySection>
-        <H2>Impact</H2>
+      <CaseStudySection title="Impact">
         <P>
           The result of my work on the Run agent action resulted in steady
           growth in customers using custom agents and laid the groundwork for
@@ -379,7 +355,7 @@ const RunAgentPage = () => (
           action.
         </P>
       </CaseStudySection>
-    </SectionWrapper>
+    </CaseStudyBody>
   </Layout>
 );
 

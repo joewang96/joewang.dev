@@ -27,3 +27,5 @@ Requires Node 22.12 or newer.
 1. Create the component in `src/pages`, including `<SEO title="..." />`.
 2. Add its path to `PATHS` in `src/tokens.js`.
 3. Add it to `ROUTES` in `src/routes.js`.
+
+For a case study, wrap the content in `CaseStudyBody` and give each `CaseStudySection` a `title`. The title is both the heading and its entry in the table of contents. Also add the case study to `src/projects.js`, which the homepage and "Next case study" cards use.
