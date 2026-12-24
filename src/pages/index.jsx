@@ -15,8 +15,8 @@ const SectionWrapper = styled.div`
   gap: 80px;
 `;
 
-const IndexPage = ({ location }) => (
-  <Layout location={location}>
+const IndexPage = () => (
+  <Layout>
     <SEO title="Joseph Wang" hideTitle={true} />
     <SectionWrapper>
       <Hero />

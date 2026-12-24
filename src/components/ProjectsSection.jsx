@@ -2,13 +2,13 @@ import React from 'react';
 import styled from 'styled-components';
 import H2 from '../elements/H2';
 import P from '../elements/P';
+import Link from './Link';
 import { COLORS, SIZES, PATHS } from '../tokens';
-import { Link } from 'gatsby';
 
-import * as workflowPlanImg from '../images/plan-mode/PlanModeHero.png';
-import * as runAgentImg from '../images/run-agent/RunAgentHero.png';
-import * as triggerImg from '../images/triggers/TriggerHero.png';
-import * as actionBuilderImg from '../images/action-builder/CABHero.png';
+import workflowPlanImg from '../images/plan-mode/PlanModeHero.png';
+import runAgentImg from '../images/run-agent/RunAgentHero.png';
+import triggerImg from '../images/triggers/TriggerHero.png';
+import actionBuilderImg from '../images/action-builder/CABHero.png';
 
 const Wrapper = styled.div``;
 
@@ -17,10 +17,10 @@ const ProjectImage = styled.div`
   height: 120px;
   border-radius: 4px;
 
-  background-size: ${({ imageSize }) => (!!imageSize ? imageSize : 'cover')};
+  background-size: ${({ $imageSize }) => $imageSize || 'cover'};
   background-position: center;
   background-repeat: no-repeat;
-  background-image: url('${({ imageSrc }) => imageSrc}');
+  background-image: url('${({ $imageSrc }) => $imageSrc}');
   background-color: ${COLORS.IMG_BG};
 
   @media (max-width: ${SIZES.BREAK_XS}) {
@@ -90,22 +90,11 @@ const ProjectList = styled.div`
 
 class ProjectItem extends React.Component {
   render() {
-    const {
-      title,
-      subtitle,
-      imageSrc,
-      imageSize,
-      imageAlt,
-      ...rest
-    } = this.props;
+    const { title, subtitle, imageSrc, imageSize, ...rest } = this.props;
 
     return (
       <ProjectTile {...rest}>
-        <ProjectImage
-          imageSrc={imageSrc}
-          imageSize={imageSize}
-          imageAlt={imageAlt}
-        />
+        <ProjectImage $imageSrc={imageSrc} $imageSize={imageSize} />
         <ProjectInfo>
           <ProjectTitle>{title}</ProjectTitle>
           <ProjectDescription>{subtitle}</ProjectDescription>
@@ -123,29 +112,25 @@ const ProjectsSection = () => (
         title="Conversational building of agentic automation"
         subtitle="Designed an AI thought partner that plans, builds, and tests complex automations side-by-side with the user."
         imageSrc={workflowPlanImg}
-        imageAlt=""
-        to={PATHS.WORKFLOW_PLAN}
+        href={PATHS.WORKFLOW_PLAN}
       />
       <ProjectItem
         title="Run agent workflow action"
         subtitle="Enabling customers to orchestrate agents to execute work and pass structured data downstream within workflows."
         imageSrc={runAgentImg}
-        imageAlt=""
-        to={PATHS.RUN_AGENT}
+        href={PATHS.RUN_AGENT}
       />
       <ProjectItem
         title="Third party triggers for HubSpot workflows"
         subtitle="Allowing customers to trigger business automations using data living outside the HubSpot ecosystem."
         imageSrc={triggerImg}
-        imageAlt=""
-        to={PATHS.THIRD_PARTY_TRIGGER}
+        href={PATHS.THIRD_PARTY_TRIGGER}
       />
       <ProjectItem
         title="Developer tooling for an automation platform"
         subtitle="Enabling simpler creation and management of custom workflow actions."
         imageSrc={actionBuilderImg}
-        imageAlt=""
-        to={PATHS.ACTION_BUILDER}
+        href={PATHS.ACTION_BUILDER}
       />
     </ProjectList>
   </Wrapper>

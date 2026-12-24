@@ -13,20 +13,20 @@ import TldrBanner from '../components/case-study/TldrBanner';
 import CaseStudyTopNav from '../components/case-study/CaseStudyTopNav';
 import { PATHS } from '../tokens';
 
-import * as heroImg from '../images/triggers/TriggerHero.png';
+import heroImg from '../images/triggers/TriggerHero.png';
 
-import * as triggerAppCatalog from '../images/triggers/trigger-app-catalog.png';
-import * as triggerPreAuth from '../images/triggers/trigger-oauth-config.png';
-import * as triggerOauth from '../images/triggers/trigger-oauth-modal.png';
-import * as sheetSelect from '../images/triggers/googlesheet-spreadsheet-select.png';
-import * as sheetModal from '../images/triggers/googlesheet-spreadsheet-modal.png';
-import * as triggerConfigured from '../images/triggers/googlesheets-configured.png';
-import * as sheetManage1 from '../images/triggers/googlesheets-managedata-1.png';
-import * as sheetManage2 from '../images/triggers/googlesheets-managedata-2.png';
-import * as sheetManage3 from '../images/triggers/googlesheets-managedata-3.png';
-import * as sheetManage4 from '../images/triggers/googlesheets-managedata-4.png';
-import * as triggerSpecSheet from '../images/triggers/AccountConnect_SpecSheet.png';
-import * as triggerApiKey from '../images/triggers/AppTrigger_API_Key_2.png';
+import triggerAppCatalog from '../images/triggers/trigger-app-catalog.png';
+import triggerPreAuth from '../images/triggers/trigger-oauth-config.png';
+import triggerOauth from '../images/triggers/trigger-oauth-modal.png';
+import sheetSelect from '../images/triggers/googlesheet-spreadsheet-select.png';
+import sheetModal from '../images/triggers/googlesheet-spreadsheet-modal.png';
+import triggerConfigured from '../images/triggers/googlesheets-configured.png';
+import sheetManage1 from '../images/triggers/googlesheets-managedata-1.png';
+import sheetManage2 from '../images/triggers/googlesheets-managedata-2.png';
+import sheetManage3 from '../images/triggers/googlesheets-managedata-3.png';
+import sheetManage4 from '../images/triggers/googlesheets-managedata-4.png';
+import triggerSpecSheet from '../images/triggers/AccountConnect_SpecSheet.png';
+import triggerApiKey from '../images/triggers/AppTrigger_API_Key_2.png';
 
 const SectionWrapper = styled.div`
   position: relative;
@@ -35,10 +35,10 @@ const SectionWrapper = styled.div`
   gap: 80px;
 `;
 
-const ThirdPartyTriggerPage = ({ location }) => (
-  <Layout location={location}>
+const ThirdPartyTriggerPage = () => (
+  <Layout>
     <SEO title="Third party triggers for HubSpot workflows" />
-    <CaseStudyTopNav nextPath={`..${PATHS.ACTION_BUILDER}`} />
+    <CaseStudyTopNav nextPath={PATHS.ACTION_BUILDER} />
     <SectionWrapper>
       <CaseStudyHeroHero
         title="Third party triggers for HubSpot workflows"

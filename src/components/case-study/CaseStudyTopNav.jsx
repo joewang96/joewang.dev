@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Link } from 'gatsby';
 
+import Link from '../Link';
 import { COLORS, FONTS, FONT_SIZE } from '../../tokens';
 
 const SUBTLE_TEXT = '#d8d7d7';
@@ -54,9 +54,9 @@ class CaseStudyTopNav extends React.Component {
 
     return (
       <NavWrapper {...rest}>
-        <NavLink to="/">Back home</NavLink>
+        <NavLink href="/">Back home</NavLink>
         <Dot role="presentation" />
-        <NavLink to={nextPath}>Next case study</NavLink>
+        <NavLink href={nextPath}>Next case study</NavLink>
       </NavWrapper>
     );
   }

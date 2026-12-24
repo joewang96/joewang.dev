@@ -13,17 +13,17 @@ import TldrBanner from '../components/case-study/TldrBanner';
 import CaseStudyTopNav from '../components/case-study/CaseStudyTopNav';
 import { PATHS } from '../tokens';
 
-import * as heroImg from '../images/plan-mode/PlanModeHero.png';
-import * as planCardImg from '../images/plan-mode/planmode-3.png';
-import * as agentHubOverview from '../images/plan-mode/planmode-1.png';
-import * as planFocusMode from '../images/plan-mode/planmode-2.png';
-import * as planCardFramework from '../images/plan-mode/plan-card-framework-stacked.png';
-import * as exampelScenarios from '../images/plan-mode/PlanCard_ExampleScenarios.png';
-import * as planFollowUp from '../images/plan-mode/planmode-followup.png';
-import * as interactiveDrag from '../images/plan-mode/interactivemode-drag.png';
-import * as interactiveContext from '../images/plan-mode/interactivemode-selection-context.png';
-import * as interactiveLoaderNode from '../images/plan-mode/interactivemode-loader-node.png';
-import * as interactiveCreated from '../images/plan-mode/interactivemode-create.png';
+import heroImg from '../images/plan-mode/PlanModeHero.png';
+import planCardImg from '../images/plan-mode/planmode-3.png';
+import agentHubOverview from '../images/plan-mode/planmode-1.png';
+import planFocusMode from '../images/plan-mode/planmode-2.png';
+import planCardFramework from '../images/plan-mode/plan-card-framework-stacked.png';
+import exampelScenarios from '../images/plan-mode/PlanCard_ExampleScenarios.png';
+import planFollowUp from '../images/plan-mode/planmode-followup.png';
+import interactiveDrag from '../images/plan-mode/interactivemode-drag.png';
+import interactiveContext from '../images/plan-mode/interactivemode-selection-context.png';
+import interactiveLoaderNode from '../images/plan-mode/interactivemode-loader-node.png';
+import interactiveCreated from '../images/plan-mode/interactivemode-create.png';
 
 const SectionWrapper = styled.div`
   position: relative;
@@ -32,10 +32,10 @@ const SectionWrapper = styled.div`
   gap: 80px;
 `;
 
-const WorkflowPlanModePage = ({ location }) => (
-  <Layout location={location}>
+const WorkflowPlanModePage = () => (
+  <Layout>
     <SEO title="Conversational building of agentic automation" />
-    <CaseStudyTopNav nextPath={`..${PATHS.RUN_AGENT}`} />
+    <CaseStudyTopNav nextPath={PATHS.RUN_AGENT} />
     <SectionWrapper>
       <CaseStudyHeroHero
         title="Conversational building of agentic automation"
@@ -91,7 +91,7 @@ const WorkflowPlanModePage = ({ location }) => (
           In designing our new agentic workflow builder for the Agent Hub
           release, I had two main problems I wanted to solve for:  
         </P>
-        <P>
+        <P as="div">
           <ol>
             <li>
               How could we reduce the time it takes for customers to build out
@@ -179,7 +179,7 @@ const WorkflowPlanModePage = ({ location }) => (
         </P>
         <P>The goal of the preview card was to accomplish the following:</P>
 
-        <P>
+        <P as="div">
           <ol>
             <li>
               Ensure Breeze didn’t hallucinate anything, as that is a risk with

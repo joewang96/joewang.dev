@@ -13,21 +13,21 @@ import TldrBanner from '../components/case-study/TldrBanner';
 import CaseStudyTopNav from '../components/case-study/CaseStudyTopNav';
 import { PATHS } from '../tokens';
 
-import * as heroImg from '../images/run-agent/RunAgentHero.png';
-import * as pocImg1 from '../images/run-agent/runagent_poc_1.png';
-import * as pocImg2 from '../images/run-agent/runagent_poc_2.png';
-import * as pocImg3 from '../images/run-agent/runagent_poc_3.png';
-import * as runAgentSelect from '../images/run-agent/RunAgent_AgentSelect.png';
-import * as runAgentTwoOutputs from '../images/run-agent/RunAgent_Initial_TwoOutputs.png';
-import * as runAgentFinal1 from '../images/run-agent/RunAgent_OutputTypes.png';
-import * as runAgentFinal2 from '../images/run-agent/RunAgent_BlankConfig.png';
-import * as runAgentFinal3 from '../images/run-agent/RunAgent_GeneratingOutputs.png';
-import * as runAgentFinal4 from '../images/run-agent/RunAgent_OutputsGenerated.png';
-import * as runAgentFullResponse from '../images/run-agent/RunAgent_FullResponse_Tooltip.png';
-import * as runAgentOutputsConfig from '../images/run-agent/RunAgent_EditOutputs_Popover.png';
-import * as agentBuilderOutput1 from '../images/run-agent/AgentBuilder_Outputs_1.png';
-import * as agentBuilderOutput2 from '../images/run-agent/AgentBuilder_Outputs_2.png';
-import * as agentBuilderOutput3 from '../images/run-agent/AgentBuilder_Outputs_3.png';
+import heroImg from '../images/run-agent/RunAgentHero.png';
+import pocImg1 from '../images/run-agent/runagent_poc_1.png';
+import pocImg2 from '../images/run-agent/runagent_poc_2.png';
+import pocImg3 from '../images/run-agent/runagent_poc_3.png';
+import runAgentSelect from '../images/run-agent/RunAgent_AgentSelect.png';
+import runAgentTwoOutputs from '../images/run-agent/RunAgent_Initial_TwoOutputs.png';
+import runAgentFinal1 from '../images/run-agent/RunAgent_OutputTypes.png';
+import runAgentFinal2 from '../images/run-agent/RunAgent_BlankConfig.png';
+import runAgentFinal3 from '../images/run-agent/RunAgent_GeneratingOutputs.png';
+import runAgentFinal4 from '../images/run-agent/RunAgent_OutputsGenerated.png';
+import runAgentFullResponse from '../images/run-agent/RunAgent_FullResponse_Tooltip.png';
+import runAgentOutputsConfig from '../images/run-agent/RunAgent_EditOutputs_Popover.png';
+import agentBuilderOutput1 from '../images/run-agent/AgentBuilder_Outputs_1.png';
+import agentBuilderOutput2 from '../images/run-agent/AgentBuilder_Outputs_2.png';
+import agentBuilderOutput3 from '../images/run-agent/AgentBuilder_Outputs_3.png';
 
 const SectionWrapper = styled.div`
   position: relative;
@@ -36,10 +36,10 @@ const SectionWrapper = styled.div`
   gap: 80px;
 `;
 
-const RunAgentPage = ({ location }) => (
-  <Layout location={location}>
+const RunAgentPage = () => (
+  <Layout>
     <SEO title="Run agent workflow action" />
-    <CaseStudyTopNav nextPath={`..${PATHS.THIRD_PARTY_TRIGGER}`} />
+    <CaseStudyTopNav nextPath={PATHS.THIRD_PARTY_TRIGGER} />
     <SectionWrapper>
       <CaseStudyHeroHero
         title="Run agent workflow action"
@@ -139,7 +139,7 @@ const RunAgentPage = ({ location }) => (
           wanted to focus on:
         </P>
 
-        <P>
+        <P as="div">
           <ol>
             <li>
               Gather initial feedback on our POC solution to identify top areas
@@ -184,7 +184,7 @@ const RunAgentPage = ({ location }) => (
           emerged:
         </P>
 
-        <P>
+        <P as="div">
           <ol>
             <li>
               We validated our hypothesis that Workflows should be where

@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 import styled from 'styled-components';
 
 import './layout.css';
@@ -9,7 +8,7 @@ import { SIZES } from '../tokens';
 const Main = styled.main``;
 
 const Content = styled.div`
-  opacity: ${({ mounted }) => (mounted ? 1 : 0)};
+  opacity: ${({ $mounted }) => ($mounted ? 1 : 0)};
   transition: 500ms opacity ease-in-out;
   padding: 0 60px;
   max-width: ${SIZES.MAX_WIDTH};
@@ -40,16 +39,12 @@ class Layout extends React.Component {
     const { children } = this.props;
     const { mounted } = this.state;
     return (
-      <Content mounted={mounted}>
+      <Content $mounted={mounted}>
         <Main>{children}</Main>
         <Footer />
       </Content>
     );
   }
 }
-
-Layout.propTypes = {
-  children: PropTypes.node.isRequired,
-};
 
 export default Layout;

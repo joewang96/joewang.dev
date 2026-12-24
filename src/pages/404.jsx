@@ -49,8 +49,8 @@ const Body = styled(P)`
   }
 `;
 
-const NotFoundPage = ({ location }) => (
-  <Layout location={location}>
+const NotFoundPage = () => (
+  <Layout>
     <SEO title="404: Not found" />
 
     <Wrapper>

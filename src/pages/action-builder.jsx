@@ -13,19 +13,19 @@ import TldrBanner from '../components/case-study/TldrBanner';
 import CaseStudyTopNav from '../components/case-study/CaseStudyTopNav';
 import { PATHS } from '../tokens';
 
-import * as heroImg from '../images/action-builder/CABHero.png';
-import * as CAB_AddInputs from '../images/action-builder/CAB_AddInputs.png';
-import * as CAB_GetStarted_Before from '../images/action-builder/CAB_GetStarted_Before.png';
-import * as CAB_DevGuide from '../images/action-builder/CAB_DevGuide.png';
-import * as CAB_ReviewPanel from '../images/action-builder/CAB_ReviewPanel.png';
-import * as CAB_System from '../images/action-builder/CAB_System.png';
-import * as CustomAction_Schema from '../images/action-builder/CustomAction_Schema.png';
-import * as CAB_ClientApp_1 from '../images/action-builder/CAB_ClientApp_1.png';
-import * as CAB_ClientApp_2 from '../images/action-builder/CAB_ClientApp_2.png';
-import * as CAB_Skill_Review from '../images/action-builder/CAB_Skill_Review.png';
-import * as CAB_LLM_Module from '../images/action-builder/CAB_LLM_Module.png';
-import * as CAB_Header_Spec from '../images/action-builder/CAB_Header_Spec.png';
-import * as CAB_Table from '../images/action-builder/CAB_Table.png';
+import heroImg from '../images/action-builder/CABHero.png';
+import CAB_AddInputs from '../images/action-builder/CAB_AddInputs.png';
+import CAB_GetStarted_Before from '../images/action-builder/CAB_GetStarted_Before.png';
+import CAB_DevGuide from '../images/action-builder/CAB_DevGuide.png';
+import CAB_ReviewPanel from '../images/action-builder/CAB_ReviewPanel.png';
+import CAB_System from '../images/action-builder/CAB_System.png';
+import CustomAction_Schema from '../images/action-builder/CustomAction_Schema.png';
+import CAB_ClientApp_1 from '../images/action-builder/CAB_ClientApp_1.png';
+import CAB_ClientApp_2 from '../images/action-builder/CAB_ClientApp_2.png';
+import CAB_Skill_Review from '../images/action-builder/CAB_Skill_Review.png';
+import CAB_LLM_Module from '../images/action-builder/CAB_LLM_Module.png';
+import CAB_Header_Spec from '../images/action-builder/CAB_Header_Spec.png';
+import CAB_Table from '../images/action-builder/CAB_Table.png';
 
 const SectionWrapper = styled.div`
   position: relative;
@@ -34,10 +34,10 @@ const SectionWrapper = styled.div`
   gap: 80px;
 `;
 
-const ActionBuilderPage = ({ location }) => (
-  <Layout location={location}>
+const ActionBuilderPage = () => (
+  <Layout>
     <SEO title="Developer tooling for an automation platform" />
-    <CaseStudyTopNav nextPath={`..${PATHS.WORKFLOW_PLAN}`} />
+    <CaseStudyTopNav nextPath={PATHS.WORKFLOW_PLAN} />
     <SectionWrapper>
       <CaseStudyHeroHero
         title="Developer tooling for an automation platform"

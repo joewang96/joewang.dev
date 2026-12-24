@@ -33,10 +33,23 @@ const CopyrightText = styled(P)`
   font-family: ${FONTS.MONO};
 `;
 
+// The HTML is prerendered, so its year can be older than the visitor's. Update it
+// in place instead of letting React report a mismatch.
+const CurrentYear = () => (
+  <span
+    suppressHydrationWarning
+    ref={(node) => {
+      if (node) node.textContent = new Date().getFullYear();
+    }}
+  >
+    {new Date().getFullYear()}
+  </span>
+);
+
 const Footer = () => (
   <StyledFooter>
     <CopyrightText>
-      &copy; {new Date().getFullYear()} Joseph Wang. Made in{' '}
+      &copy; <CurrentYear /> Joseph Wang. Made in{' '}
       <Breakline>Fairfax, VA</Breakline>
     </CopyrightText>
   </StyledFooter>
