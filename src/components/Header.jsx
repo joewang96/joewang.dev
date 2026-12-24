@@ -61,11 +61,11 @@ const HomeLink = styled(Link)`
 const Nav = styled.nav`
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 28px;
 
   a {
     font-family: ${FONTS.SANS};
-    font-size: ${FONT_SIZE.XS};
+    font-size: ${FONT_SIZE.SM};
     font-weight: 600;
     line-height: 140%;
     text-decoration: none;

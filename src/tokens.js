@@ -46,7 +46,7 @@ export const FONTS = {
 };
 
 export const FONT_SIZE = {
-  TITLE: '56px',
+  TITLE: '60px',
   SUBTITLE: '44px',
   SECTION_HEAD: '40px',
   BODY: '18px',

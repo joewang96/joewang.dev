@@ -5,7 +5,7 @@ import gridBackground, { gridHeight } from '../../elements/gridBackground';
 import H1 from '../../elements/H1';
 
 import { SIZES } from '../../tokens';
-import CaseStudyImage from './CaseStudyImage';
+import { Image } from './CaseStudyImage';
 
 export const INTRO_ID = 'intro';
 
@@ -41,7 +41,7 @@ const Wrapper = styled.div`
 const CaseStudyHero = ({ title, image }) => (
   <Wrapper id={INTRO_ID} tabIndex={-1}>
     <H1>{title}</H1>
-    <CaseStudyImage src={image} />
+    <Image src={image} alt="" />
   </Wrapper>
 );
 

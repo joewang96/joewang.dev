@@ -7,7 +7,7 @@ const P = styled.p`
   font-size: ${FONT_SIZE.BODY};
   font-optical-sizing: auto;
   font-style: normal;
-  line-height: 140%;
+  line-height: 150%;
   font-weight: 400;
   color: ${COLORS.TEXT_SUBTLE};
 

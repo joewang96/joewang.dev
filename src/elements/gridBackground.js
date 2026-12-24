@@ -6,6 +6,9 @@ const CELL = 69;
 const LINE = 2;
 const LINE_COLOR = `${COLORS.SURFACE} ${LINE}px`;
 
+// The same line as a border
+export const gridLine = `${LINE}px solid ${COLORS.SURFACE}`;
+
 // Height of a grid with this many rows, including its closing line
 export const gridHeight = (rows) => `${rows * CELL + LINE}px`;
 
@@ -27,7 +30,7 @@ const gridBackground = css`
   background-size: ${CELL}px ${CELL}px;
   /* "round" adjusts row height slightly so the grid always ends on a line */
   background-repeat: repeat round;
-  border-bottom: ${LINE}px solid ${COLORS.SURFACE};
+  border-bottom: ${gridLine};
 `;
 
 export default gridBackground;

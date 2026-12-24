@@ -49,27 +49,21 @@ const Hero = () => (
   <Wrapper>
     <TitleContainer>
       <H1>Joe Wang</H1>
-      <ItalicSubtitle>
-        Senior Product Designer, formerly @ HubSpot
-      </ItalicSubtitle>
+      <ItalicSubtitle>Senior Product Designer</ItalicSubtitle>
     </TitleContainer>
     <Body>
       <P>
-        I’m a product and UX designer with a strong technical background. I have
-        experience working on enterprise workflow automation, AI orchestration,
-        and developer ecosystems — always ensuring powerful but potentially
-        complex functionality remains easy to use.
-      </P>
-      <P>
-        Utilizing my background as a software engineer, I can collaborate
-        closely with engineering teams to navigate platform constraints, rapidly
-        prototype interactions, and bridge the gap between technical reality and
-        design vision.
+        I'm a Product designer and former senior software engineer who turns
+        complex systems into products people find easy to use. With 6+ years
+        working across B2B workflow automation, agentic systems, developer
+        tooling, and design systems I bridge design and engineering by
+        prototyping in real code with AI and enjoy working closely with
+        cross-functional partners.
       </P>
     </Body>
     <ActionContainer>
       <ButtonLink
-        href="https://www.linkedin.com/in/joseph-wang-7b0751129/"
+        href="https://www.linkedin.com/in/josephwang96/"
         target="_blank"
       >
         LinkedIn

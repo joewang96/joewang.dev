@@ -1,32 +1,31 @@
 import React from 'react';
 
 import styled from 'styled-components';
+import { gridLine } from '../elements/gridBackground';
 import P from '../elements/P';
 import { FONTS, FONT_SIZE, SIZES } from '../tokens';
 
-const Breakline = styled.span`
-  display: inline-block;
-`;
-
+// The sides match the page header. Each page sets its own space above the footer, so
+// the next case study grid can end right on the top border.
 const StyledFooter = styled.footer`
   position: relative;
-  margin-top: 120px;
-  margin-bottom: 60px;
+  display: flex;
+  justify-content: space-between;
+  gap: 4px 24px;
+  padding: 40px ${SIZES.PAGE_MARGIN};
+  border-top: ${gridLine};
 
   @media (max-width: ${SIZES.BREAK_SM}) {
-    margin-top: 100px;
-  }
-  @media (max-width: ${SIZES.BREAK_SM}) {
-    margin-top: 80px;
-    margin-bottom: 40px;
+    flex-direction: column;
+    padding: 40px 32px;
   }
 
   @media (max-width: ${SIZES.BREAK_XS}) {
-    text-align: center;
+    padding: 40px 24px;
   }
 `;
 
-const CopyrightText = styled(P)`
+const FooterText = styled(P)`
   && {
     font-size: ${FONT_SIZE.XS};
   }
@@ -48,10 +47,10 @@ const CurrentYear = () => (
 
 const Footer = () => (
   <StyledFooter>
-    <CopyrightText>
-      &copy; <CurrentYear /> Joseph Wang. Made in{' '}
-      <Breakline>Fairfax, VA</Breakline>
-    </CopyrightText>
+    <FooterText>
+      &copy; <CurrentYear /> Joseph Wang
+    </FooterText>
+    <FooterText>Made in Fairfax, VA</FooterText>
   </StyledFooter>
 );
 

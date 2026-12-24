@@ -14,12 +14,12 @@ const Wrapper = styled.div`
   justify-content: center;
   align-items: center;
 
-  height: calc(100vh - 100px - 163px - 60px);
+  /* Fills the screen, minus the header, the footer and the padding below */
+  height: calc(100vh - 68px - 103px - 120px);
   min-height: 400px;
   box-sizing: content-box;
 
   padding: 0 ${SIZES.PADDING_DESKTOP};
-  margin-bottom: 60px;
 
   @media (max-width: ${SIZES.BREAK_MD}) {
     padding: 0 ${SIZES.PADDING_TABLET};

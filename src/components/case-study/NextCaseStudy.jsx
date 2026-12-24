@@ -10,20 +10,19 @@ import { SIZES } from '../../tokens';
 const Wrapper = styled.aside`
   position: relative;
   isolation: isolate;
-  padding-top: 40px;
+  /* On desktop this makes the grid exactly 5 rows high, keeping lines crisp */
+  padding: 40px 0 75px;
 
-  /* The grid runs past the card, into the space above the footer */
+  /* The top border of the footer closes the grid */
   &::before {
     ${gridBackground}
     top: 0;
-    /* On desktop this makes the height exactly 5 rows, keeping lines crisp */
-    bottom: -77px;
+    bottom: 0;
+    border-bottom: none;
   }
 
   @media (max-width: ${SIZES.BREAK_SM}) {
-    &::before {
-      bottom: -40px;
-    }
+    padding-bottom: 40px;
   }
 `;
 

@@ -73,7 +73,7 @@ class JobItem extends React.Component {
         <PositionContainer>
           <JobTitle>
             {title}
-            {!!team && ` · ${team}`}
+            {!!team && `, ${team}`}
           </JobTitle>
           <Company>{company}</Company>
         </PositionContainer>
@@ -100,36 +100,36 @@ const WorkSection = () => (
         title="Senior Product Designer"
         team="Automation"
         company="HubSpot"
-        start="2026"
-        end="2026"
+        start="Mar 2026"
+        end="Oct 2026"
       />
       <JobItem
         title="Product Designer"
         team="Automation"
         company="HubSpot"
-        start="2024"
-        end="2026"
+        start="Jan 2024"
+        end="Mar 2026"
       />
       <JobItem
         title="Associate Product Designer"
         team="Automation"
         company="HubSpot"
-        start="2022"
-        end="2024"
+        start="Aug 2022"
+        end="Jan 2024"
       />
       <JobItem
         title="Senior Software Engineer"
         team="Design Systems"
         company="HubSpot"
-        start="2021"
-        end="2022"
+        start="Oct 2021"
+        end="Aug 2022"
       />
       <JobItem
         title="Software Engineer"
         team="Design Systems"
         company="HubSpot"
-        start="2020"
-        end="2021"
+        start="Jun 2020"
+        end="Oct 2021"
       />
     </JobList>
   </Wrapper>

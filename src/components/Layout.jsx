@@ -44,8 +44,8 @@ class Layout extends React.Component {
         <Header />
         <Content $mounted={mounted}>
           <Main>{children}</Main>
-          <Footer />
         </Content>
+        <Footer />
       </>
     );
   }

@@ -69,6 +69,3 @@ yarn-error.log
 .pnp.js
 # Yarn Integrity file
 .yarn-integrity
-
-# Contains the site password and a phone number, and this repo is public
-public/Joseph_Wang_Resume.pdf

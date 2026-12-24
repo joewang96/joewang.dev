@@ -18,6 +18,11 @@ body {
   overflow-x: clip;
 }
 
+/* Keeps the page still while the image lightbox is open */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 button {
   cursor: pointer;
 }
