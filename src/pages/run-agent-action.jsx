@@ -9,6 +9,7 @@ import CaseStudySection from '../components/case-study/CaseStudySection';
 import CaseStudyImage from '../components/case-study/CaseStudyImage';
 import TldrBanner from '../components/case-study/TldrBanner';
 import { PATHS } from '../tokens';
+import { PROJECTS } from '../projects';
 
 import heroImg from '../images/run-agent/RunAgentHero.png';
 import pocImg1 from '../images/run-agent/runagent_poc_1.png';
@@ -28,9 +29,9 @@ import agentBuilderOutput3 from '../images/run-agent/AgentBuilder_Outputs_3.png'
 
 const RunAgentPage = () => (
   <Layout>
-    <SEO title="Run agent workflow action" />
+    <SEO title={PROJECTS[1].title} />
     <CaseStudyBody
-      title="Run agent workflow action"
+      title={PROJECTS[1].title}
       role="Lead product designer"
       timeframe="October 2025 - December 2025"
       tags="User research, interaction design, AI agent design, rapid prototyping"

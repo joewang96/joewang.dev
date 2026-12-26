@@ -9,6 +9,7 @@ import CaseStudySection from '../components/case-study/CaseStudySection';
 import CaseStudyImage from '../components/case-study/CaseStudyImage';
 import TldrBanner from '../components/case-study/TldrBanner';
 import { PATHS } from '../tokens';
+import { PROJECTS } from '../projects';
 
 import heroImg from '../images/triggers/TriggerHero.png';
 
@@ -27,9 +28,9 @@ import triggerApiKey from '../images/triggers/AppTrigger_API_Key_2.png';
 
 const ThirdPartyTriggerPage = () => (
   <Layout>
-    <SEO title="Third party triggers for HubSpot workflows" />
+    <SEO title={PROJECTS[2].title} />
     <CaseStudyBody
-      title="Third party triggers for HubSpot workflows"
+      title={PROJECTS[2].title}
       role="Lead product designer"
       timeframe="January 2026 - April 2026"
       tags="Interaction design, platform design, systems thinking, app integrations"

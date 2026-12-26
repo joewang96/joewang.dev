@@ -9,6 +9,7 @@ import CaseStudySection from '../components/case-study/CaseStudySection';
 import CaseStudyImage from '../components/case-study/CaseStudyImage';
 import TldrBanner from '../components/case-study/TldrBanner';
 import { PATHS } from '../tokens';
+import { PROJECTS } from '../projects';
 
 import heroImg from '../images/action-builder/CABHero.png';
 import CAB_AddInputs from '../images/action-builder/CAB_AddInputs.png';
@@ -26,9 +27,9 @@ import CAB_Table from '../images/action-builder/CAB_Table.png';
 
 const ActionBuilderPage = () => (
   <Layout>
-    <SEO title="Developer tooling for an automation platform" />
+    <SEO title={PROJECTS[3].title} />
     <CaseStudyBody
-      title="Developer tooling for an automation platform"
+      title={PROJECTS[3].title}
       role="Lead product designer"
       timeframe="November 2024 - August 2025"
       tags="Interaction design, systems design, developer tooling"

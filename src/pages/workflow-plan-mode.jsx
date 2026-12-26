@@ -9,6 +9,7 @@ import CaseStudySection from '../components/case-study/CaseStudySection';
 import CaseStudyImage from '../components/case-study/CaseStudyImage';
 import TldrBanner from '../components/case-study/TldrBanner';
 import { PATHS } from '../tokens';
+import { PROJECTS } from '../projects';
 
 import heroImg from '../images/plan-mode/PlanModeHero.png';
 import planCardImg from '../images/plan-mode/planmode-3.png';
@@ -24,9 +25,9 @@ import interactiveCreated from '../images/plan-mode/interactivemode-create.png';
 
 const WorkflowPlanModePage = () => (
   <Layout>
-    <SEO title="Conversational building of agentic automation" />
+    <SEO title={PROJECTS[0].title} />
     <CaseStudyBody
-      title="Conversational building of agentic automation"
+      title={PROJECTS[0].title}
       role="Lead product designer"
       timeframe="April 2026 - September 2026"
       tags="Interaction design, conversational design, AI prototyping, 0 → 1"
