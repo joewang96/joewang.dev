@@ -29,9 +29,9 @@ const ActionBuilderPage = () => (
     <SEO title="Developer tooling for an automation platform" />
     <CaseStudyBody
       title="Developer tooling for an automation platform"
-      company="HubSpot"
-      role="Product Designer"
-      timeframe="2024 - 2025"
+      role="Sole designer"
+      timeframe="November 2024 - August 2025"
+      tags="Interaction design, systems design, developer tooling"
       image={heroImg}
       bannerSlot={
         <TldrBanner>

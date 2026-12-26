@@ -31,9 +31,9 @@ const Summary = styled.div`
 // CaseStudySection, so sections must be direct children.
 const CaseStudyBody = ({
   title,
-  company,
   role,
   timeframe,
+  tags,
   image,
   bannerSlot,
   nextPath,
@@ -55,11 +55,7 @@ const CaseStudyBody = ({
         <CaseStudyHero title={title} image={image} />
         <Content>
           <Summary>
-            <CaseStudyDetails
-              company={company}
-              role={role}
-              timeframe={timeframe}
-            />
+            <CaseStudyDetails role={role} timeframe={timeframe} tags={tags} />
             {bannerSlot}
           </Summary>
           {children}

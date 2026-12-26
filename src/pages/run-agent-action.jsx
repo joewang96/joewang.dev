@@ -31,9 +31,9 @@ const RunAgentPage = () => (
     <SEO title="Run agent workflow action" />
     <CaseStudyBody
       title="Run agent workflow action"
-      company="HubSpot"
-      role="Product Designer"
-      timeframe="Q4 2025"
+      role="Lead designer"
+      timeframe="October 2025 - December 2025"
+      tags="User research, interaction design, AI agent design"
       image={heroImg}
       bannerSlot={
         <TldrBanner>

@@ -50,7 +50,7 @@ const HomeLink = styled(Link)`
   transition: filter 200ms ease-in-out;
 
   &:hover {
-    filter: brightness(1.2);
+    filter: brightness(1.5);
   }
 
   img {

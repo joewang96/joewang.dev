@@ -5,6 +5,7 @@ import { COLORS, FONTS, FONT_SIZE, SIZES } from '../tokens';
 
 const ExternalIcon = styled(ArrowSquareOutIcon)`
   margin-bottom: 1px;
+  color: ${COLORS.ACCENT};
 `;
 
 const Link = styled.a`
@@ -13,14 +14,14 @@ const Link = styled.a`
   align-items: center;
   gap: 6px;
   text-decoration: none;
-  color: ${COLORS.ACCENT};
+  color: ${COLORS.TEXT};
   background: ${COLORS.SURFACE};
-  padding: 4px 10px;
+  padding: 6px 12px;
   font-size: ${FONT_SIZE.XS};
   font-weight: 500;
   font-family: ${FONTS.MONO};
   border: 1px solid ${COLORS.BORDER};
-  border-radius: ${SIZES.BORDER_RADIUS};
+  border-radius: ${SIZES.BORDER_RADIUS_SM};
   transition: all 200ms ease-in-out;
 
   &:hover {

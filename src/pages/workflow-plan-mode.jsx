@@ -27,9 +27,9 @@ const WorkflowPlanModePage = () => (
     <SEO title="Conversational building of agentic automation" />
     <CaseStudyBody
       title="Conversational building of agentic automation"
-      company="HubSpot"
-      role="Senior Product Designer"
-      timeframe="Q3 2026"
+      role="Lead designer"
+      timeframe="April 2026 - September 2026"
+      tags="Interaction design, conversational design, AI prototyping, 0 → 1"
       image={heroImg}
       bannerSlot={
         <TldrBanner>
