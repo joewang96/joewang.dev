@@ -24,7 +24,8 @@ const ActionContainer = styled.div`
   display: flex;
   flex-direction: row;
   flex: 1;
-  gap: 8px;
+  gap: 12px;
+  flex-wrap: wrap;
 `;
 
 const Wrapper = styled.div`
@@ -53,10 +54,12 @@ const Hero = () => (
     </TitleContainer>
     <Body>
       <P>
-        I'm a Product designer and former senior software engineer who turns
-        complex systems into products people find easy to use. With 6+ years
-        working across B2B workflow automation, agentic systems, developer
-        tooling, and design systems I bridge design and engineering by
+        I'm a product designer and former senior software engineer who turns
+        complex systems into simple, easy to use experiences.
+      </P>
+      <P>
+        With 6+ years working across B2B workflow automation, agentic systems,
+        developer tooling, and design systems I bridge design and engineering by
         prototyping in real code with AI and enjoy working closely with
         cross-functional partners.
       </P>

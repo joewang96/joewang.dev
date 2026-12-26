@@ -7,7 +7,7 @@ const ItalicSubtitle = styled.p`
   font-size: ${FONT_SIZE.SUBTITLE};
   font-weight: 400;
   font-style: italic;
-  color: ${COLORS.TEXT_SUBTLE};
+  color: ${COLORS.ACCENT};
 
   @media (max-width: ${SIZES.BREAK_SM}) {
     font-size: 40px;

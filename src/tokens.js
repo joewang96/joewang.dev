@@ -37,6 +37,9 @@ export const SIZES = {
   SCROLL_MARGIN: '92px',
 
   BORDER_RADIUS: '8px',
+
+  // Smaller buttons need slightly less border radius to look optically similar to larger cards
+  BORDER_RADIUS_SM: '6px',
 };
 
 export const FONTS = {
@@ -48,7 +51,7 @@ export const FONTS = {
 export const FONT_SIZE = {
   TITLE: '60px',
   SUBTITLE: '44px',
-  SECTION_HEAD: '40px',
+  SECTION_HEAD: '44px',
   BODY: '18px',
   SM: '16px',
   XS: '14px',

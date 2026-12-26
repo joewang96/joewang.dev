@@ -2,6 +2,7 @@ import React from 'react';
 import styled from 'styled-components';
 import H2 from '../elements/H2';
 import P from '../elements/P';
+import hubspotIcon from '../images/hubspotIcon.svg';
 import { COLORS, FONTS, FONT_SIZE, SIZES } from '../tokens';
 
 const Wrapper = styled.div``;
@@ -25,18 +26,24 @@ const JobWrapper = styled.div`
 
 const JobTitle = styled(P)`
   margin: 0;
-  margin-bottom: 2px;
-
+  line-height: 140%;
   font-weight: 600;
   color: ${COLORS.TEXT};
 `;
 
 const Company = styled(P)`
+  display: flex;
+  align-items: center;
+  gap: 8px;
   margin: 0;
+  line-height: 140%;
 `;
 
 const PositionContainer = styled.div`
   flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 `;
 
 const Year = styled.span`
@@ -44,9 +51,12 @@ const Year = styled.span`
   font-family: ${FONTS.MONO};
   font-size: ${FONT_SIZE.XS};
   color: ${COLORS.TEXT_SUBTLE};
-  line-height: 140%;
+  line-height: 200%;
   flex-shrink: 0;
-  margin-top: 4px;
+
+  @media (max-width: ${SIZES.BREAK_XS}) {
+    line-height: 140%;
+  }
 `;
 
 const JobList = styled.div`
@@ -66,7 +76,7 @@ class JobItem extends React.Component {
   }
 
   render() {
-    const { title, team, company, start, end } = this.props;
+    const { title, team, company, icon, start, end } = this.props;
 
     return (
       <JobWrapper>
@@ -75,7 +85,10 @@ class JobItem extends React.Component {
             {title}
             {!!team && `, ${team}`}
           </JobTitle>
-          <Company>{company}</Company>
+          <Company>
+            <img src={icon} alt="" width={18} height={18} />
+            {company}
+          </Company>
         </PositionContainer>
         <Year>
           {start === end ? (
@@ -100,6 +113,7 @@ const WorkSection = () => (
         title="Senior Product Designer"
         team="Automation"
         company="HubSpot"
+        icon={hubspotIcon}
         start="Mar 2026"
         end="Oct 2026"
       />
@@ -107,6 +121,7 @@ const WorkSection = () => (
         title="Product Designer"
         team="Automation"
         company="HubSpot"
+        icon={hubspotIcon}
         start="Jan 2024"
         end="Mar 2026"
       />
@@ -114,6 +129,7 @@ const WorkSection = () => (
         title="Associate Product Designer"
         team="Automation"
         company="HubSpot"
+        icon={hubspotIcon}
         start="Aug 2022"
         end="Jan 2024"
       />
@@ -121,6 +137,7 @@ const WorkSection = () => (
         title="Senior Software Engineer"
         team="Design Systems"
         company="HubSpot"
+        icon={hubspotIcon}
         start="Oct 2021"
         end="Aug 2022"
       />
@@ -128,6 +145,7 @@ const WorkSection = () => (
         title="Software Engineer"
         team="Design Systems"
         company="HubSpot"
+        icon={hubspotIcon}
         start="Jun 2020"
         end="Oct 2021"
       />
