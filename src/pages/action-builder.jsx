@@ -29,7 +29,7 @@ const ActionBuilderPage = () => (
     <SEO title="Developer tooling for an automation platform" />
     <CaseStudyBody
       title="Developer tooling for an automation platform"
-      role="Sole designer"
+      role="Lead product designer"
       timeframe="November 2024 - August 2025"
       tags="Interaction design, systems design, developer tooling"
       image={heroImg}

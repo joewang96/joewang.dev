@@ -30,7 +30,7 @@ const ThirdPartyTriggerPage = () => (
     <SEO title="Third party triggers for HubSpot workflows" />
     <CaseStudyBody
       title="Third party triggers for HubSpot workflows"
-      role="Lead designer"
+      role="Lead product designer"
       timeframe="January 2026 - April 2026"
       tags="Interaction design, platform design, systems thinking, app integrations"
       image={heroImg}

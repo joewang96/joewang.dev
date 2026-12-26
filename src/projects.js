@@ -9,7 +9,7 @@ import actionBuilderImg from './images/action-builder/CABHero.png';
 export const PROJECTS = [
   {
     href: PATHS.WORKFLOW_PLAN,
-    title: 'Conversational building of agentic automation',
+    title: 'Plan and build automation with AI',
     subtitle:
       'Designed an AI thought partner that plans, builds, and tests complex automations side-by-side with the user.',
     imageSrc: workflowPlanImg,
@@ -18,21 +18,21 @@ export const PROJECTS = [
     href: PATHS.RUN_AGENT,
     title: 'Run agent workflow action',
     subtitle:
-      'Enabling customers to orchestrate agents to execute work and pass structured data downstream within workflows.',
+      'Orchestrate agents to execute work and pass structured data downstream within workflows.',
     imageSrc: runAgentImg,
   },
   {
     href: PATHS.THIRD_PARTY_TRIGGER,
-    title: 'Third party triggers for HubSpot workflows',
+    title: 'Third party workflow triggers',
     subtitle:
-      'Allowing customers to trigger business automations using data living outside the HubSpot ecosystem.',
+      'Automate business processes that start from app triggers outside of HubSpot.',
     imageSrc: triggerImg,
   },
   {
     href: PATHS.ACTION_BUILDER,
-    title: 'Developer tooling for an automation platform',
+    title: 'Action Builder developer tooling',
     subtitle:
-      'Enabling simpler creation and management of custom workflow actions.',
+      'Enabling simple creation and management of custom workflow actions and agent tools.',
     imageSrc: actionBuilderImg,
   },
 ];

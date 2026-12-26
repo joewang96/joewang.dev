@@ -2,7 +2,7 @@ import React from 'react';
 import styled from 'styled-components';
 
 import P from '../../elements/P';
-import { COLORS, FONTS, FONT_SIZE } from '../../tokens';
+import { COLORS, FONTS, FONT_SIZE, SIZES } from '../../tokens';
 
 const DetailContainer = styled.div`
   display: flex;

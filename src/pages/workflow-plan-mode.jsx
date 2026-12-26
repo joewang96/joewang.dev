@@ -27,7 +27,7 @@ const WorkflowPlanModePage = () => (
     <SEO title="Conversational building of agentic automation" />
     <CaseStudyBody
       title="Conversational building of agentic automation"
-      role="Lead designer"
+      role="Lead product designer"
       timeframe="April 2026 - September 2026"
       tags="Interaction design, conversational design, AI prototyping, 0 → 1"
       image={heroImg}
