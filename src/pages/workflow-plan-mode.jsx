@@ -45,13 +45,15 @@ const WorkflowPlanModePage = () => (
           <P as="div">
             <ul>
               <li>
-                45% → 75% of active portals (customer accounts) using Breeze to
-                build their automations
+                <strong>45% → 75%</strong> of active portals (customer accounts)
+                using Breeze to build their automations
               </li>
-              <li>70% of all new automations built with Breeze</li>
               <li>
-                73% average CSAT, among the highest rated Breeze tools in the
-                product
+                <strong>70%</strong> of all new automations built with Breeze
+              </li>
+              <li>
+                <strong>73% average CSAT</strong>, among the highest rated
+                Breeze tools in the product
               </li>
             </ul>
           </P>

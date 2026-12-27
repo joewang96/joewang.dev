@@ -23,7 +23,7 @@ export const PROJECTS = [
   },
   {
     href: PATHS.THIRD_PARTY_TRIGGER,
-    title: 'Third party workflow triggers',
+    title: 'Third-party workflow triggers',
     subtitle:
       'Automate business processes that start from app triggers outside of HubSpot.',
     imageSrc: triggerImg,
