@@ -35,6 +35,7 @@ const CaseStudyBody = ({
   timeframe,
   tags,
   image,
+  imageAlt,
   bannerSlot,
   nextPath,
   children,
@@ -52,7 +53,7 @@ const CaseStudyBody = ({
         <TableOfContents
           sections={[{ id: INTRO_ID, title: 'Intro' }, ...sections]}
         />
-        <CaseStudyHero title={title} image={image} />
+        <CaseStudyHero title={title} image={image} imageAlt={imageAlt} />
         <Content>
           <Summary>
             <CaseStudyDetails role={role} timeframe={timeframe} tags={tags} />

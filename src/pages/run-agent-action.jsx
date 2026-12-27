@@ -35,6 +35,7 @@ const RunAgentPage = () => (
       timeframe="October 2025 - December 2025"
       tags="User research, interaction design, AI agent design, rapid prototyping"
       image={heroImg}
+      imageAlt="Run agent action in a workflow, with its list of structured outputs and a form for editing the “Founding date” output"
       bannerSlot={
         <TldrBanner>
           <P>
@@ -102,7 +103,10 @@ const RunAgentPage = () => (
           and workflows.
         </P>
 
-        <CaseStudyImage src={pocImg1} />
+        <CaseStudyImage
+          src={pocImg1}
+          alt="Proof of concept for the Run agent action, with a dropdown open to choose which agent to execute"
+        />
 
         <P>
           Agents were still new to HubSpot, so I wanted to understand customers’
@@ -113,9 +117,15 @@ const RunAgentPage = () => (
           learned.
         </P>
 
-        <CaseStudyImage src={pocImg2} />
+        <CaseStudyImage
+          src={pocImg2}
+          alt="Proof of concept with the Company Research Agent selected, showing a required company name field and a collapsed “Action outputs” section"
+        />
 
-        <CaseStudyImage src={pocImg3} />
+        <CaseStudyImage
+          src={pocImg3}
+          alt="Proof of concept with “Action outputs” expanded, listing technical names such as hs_execution_state and text_response"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Research approach">
@@ -187,7 +197,10 @@ const RunAgentPage = () => (
           were presented and simplifying the content.
         </P>
 
-        <CaseStudyImage src={runAgentSelect} />
+        <CaseStudyImage
+          src={runAgentSelect}
+          alt="Redesigned agent dropdown, listing each agent with its icon, name, and creator"
+        />
 
         <P>
           The bigger issue was outputs. The POC oversimplified the link between
@@ -198,7 +211,10 @@ const RunAgentPage = () => (
           clearer.
         </P>
 
-        <CaseStudyImage src={runAgentTwoOutputs} />
+        <CaseStudyImage
+          src={runAgentTwoOutputs}
+          alt="First iteration of the Run agent action, with outputs split into “Default outputs” and “Custom agent outputs” sections"
+        />
 
         <P>
           This tested better than the POC, but the outputs section was still
@@ -213,7 +229,10 @@ const RunAgentPage = () => (
           itself, instead of in the workflow.
         </P>
 
-        <CaseStudyImage src={agentBuilderOutput1} />
+        <CaseStudyImage
+          src={agentBuilderOutput1}
+          alt="Agent Builder with a new “What data this agent returns” section, which has no recommended outputs because the agent has no instructions yet"
+        />
 
         <P>
           A new section, “What data this agent returns,” let customers add
@@ -221,14 +240,20 @@ const RunAgentPage = () => (
           suggested outputs based on the agent’s instructions.
         </P>
 
-        <CaseStudyImage src={agentBuilderOutput2} />
+        <CaseStudyImage
+          src={agentBuilderOutput2}
+          alt="Agent Builder recommending five outputs based on the agent’s instructions, including release date, developer, and average rating"
+        />
 
         <P>
           Customers could pick individual suggestions or add them all with one
           click.
         </P>
 
-        <CaseStudyImage src={agentBuilderOutput3} />
+        <CaseStudyImage
+          src={agentBuilderOutput3}
+          alt="Agent Builder after all five recommended outputs have been added to the data the agent returns"
+        />
 
         <P>
           I presented this alongside the earlier iterations to the team in
@@ -262,7 +287,10 @@ const RunAgentPage = () => (
           </ul>
         </P>
 
-        <CaseStudyImage src={runAgentFinal1} />
+        <CaseStudyImage
+          src={runAgentFinal1}
+          alt="Final Run agent action with the “Agent response format” dropdown open, offering a text response or structured data"
+        />
 
         <P>
           This gave up some flexibility, but it matched the jobs customers used
@@ -274,7 +302,10 @@ const RunAgentPage = () => (
           agent returns.
         </P>
 
-        <CaseStudyImage src={runAgentFullResponse} />
+        <CaseStudyImage
+          src={runAgentFullResponse}
+          alt="Text response format selected, with a single “Full agent response” output and a popover explaining what it contains"
+        />
 
         <P>
           Structured data needs one more step. When the agent runs, it gets
@@ -291,9 +322,15 @@ const RunAgentPage = () => (
           at the outputs.
         </P>
 
-        <CaseStudyImage src={runAgentFinal3} />
+        <CaseStudyImage
+          src={runAgentFinal3}
+          alt="Structured data format selected, with a loading placeholder while outputs are generated"
+        />
 
-        <CaseStudyImage src={runAgentFinal4} />
+        <CaseStudyImage
+          src={runAgentFinal4}
+          alt="Five generated outputs for a company research agent, such as CEO and founding date, with buttons to edit, delete, regenerate, or add more"
+        />
 
         <P>
           Each output also comes with a generated description of the data it
@@ -302,7 +339,10 @@ const RunAgentPage = () => (
           its accuracy.
         </P>
 
-        <CaseStudyImage src={runAgentOutputsConfig} />
+        <CaseStudyImage
+          src={runAgentOutputsConfig}
+          alt="“Edit output” popover for the founding date, with fields for its name, a description of the data to return, and its data format"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Impact">

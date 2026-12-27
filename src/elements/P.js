@@ -23,6 +23,7 @@ const P = styled.p`
 
   && strong {
     color: ${COLORS.TEXT};
+    font-weight: 600;
   }
 
   && ol,

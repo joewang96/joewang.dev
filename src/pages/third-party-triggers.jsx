@@ -35,6 +35,7 @@ const ThirdPartyTriggerPage = () => (
       timeframe="January 2026 - April 2026"
       tags="Interaction design, platform design, systems thinking, app integrations"
       image={heroImg}
+      imageAlt="Google Sheets chosen from a list of connected apps, a Google sign-in window, and a workflow that starts when a Google Sheet row is added or updated"
       bannerSlot={
         <TldrBanner>
           <P>
@@ -116,7 +117,10 @@ const ThirdPartyTriggerPage = () => (
           workflow triggers.
         </P>
 
-        <CaseStudyImage src={triggerAppCatalog} />
+        <CaseStudyImage
+          src={triggerAppCatalog}
+          alt="“Choose trigger” panel open to the Apps tab, with Google Sheets under “Connected apps” and Slack, Shopify, Asana, and Mailchimp under “All apps”"
+        />
 
         <P>
           Trigger search also includes apps the customer hasn’t installed, so
@@ -141,14 +145,20 @@ const ThirdPartyTriggerPage = () => (
           different one for each workflow.
         </P>
 
-        <CaseStudyImage src={triggerPreAuth} />
+        <CaseStudyImage
+          src={triggerPreAuth}
+          alt="Google Sheets trigger setup with a “Connected account” field that has no accounts available and a link to connect one"
+        />
 
         <P>
           They also sign in without leaving the workflow, using OAuth for most
           integrations.
         </P>
 
-        <CaseStudyImage src={triggerOauth} />
+        <CaseStudyImage
+          src={triggerOauth}
+          alt="Google sign-in window open over the workflow editor while the “Connected account” field shows that it’s connecting"
+        />
 
         <P>
           Not everyone has permission to connect new accounts, so I mapped out
@@ -157,7 +167,10 @@ const ThirdPartyTriggerPage = () => (
           have no accounts available and need to ask an admin to connect one.
         </P>
 
-        <CaseStudyImage src={triggerSpecSheet} />
+        <CaseStudyImage
+          src={triggerSpecSheet}
+          alt="Component spec for the connected account field, showing its states with and without accounts available, including connecting, errors, and missing permissions"
+        />
 
         <P>
           Some apps use API or other access keys instead of OAuth. To keep the
@@ -166,7 +179,10 @@ const ThirdPartyTriggerPage = () => (
           enters a key, which is encrypted and stored on our servers.
         </P>
 
-        <CaseStudyImage src={triggerApiKey} />
+        <CaseStudyImage
+          src={triggerApiKey}
+          alt="HubSpot modal for connecting an Anthropic account, with an API key field and instructions for finding the key"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Designing for dynamic data structures">
@@ -178,7 +194,10 @@ const ThirdPartyTriggerPage = () => (
           whenever the sheet is edited.
         </P>
 
-        <CaseStudyImage src={sheetSelect} />
+        <CaseStudyImage
+          src={sheetSelect}
+          alt="Google Sheets trigger setup with an account connected and no spreadsheet selected yet"
+        />
 
         <P>
           I started with the app’s own file picker for choosing the spreadsheet.
@@ -186,7 +205,10 @@ const ThirdPartyTriggerPage = () => (
           the right one easier to find.
         </P>
 
-        <CaseStudyImage src={sheetModal} />
+        <CaseStudyImage
+          src={sheetModal}
+          alt="Google’s file picker open over the workflow editor, showing a grid of spreadsheets to choose from"
+        />
 
         <P>
           From there, I used progressive disclosure to show each remaining
@@ -194,7 +216,10 @@ const ThirdPartyTriggerPage = () => (
           the specific sheet, then the row that contains the column headers.
         </P>
 
-        <CaseStudyImage src={triggerConfigured} />
+        <CaseStudyImage
+          src={triggerConfigured}
+          alt="Completed Google Sheets trigger setup, with the spreadsheet, sheet, and column header row all selected"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Managing spreadsheet data over time">
@@ -216,7 +241,10 @@ const ThirdPartyTriggerPage = () => (
           includes.
         </P>
 
-        <CaseStudyImage src={sheetManage1} />
+        <CaseStudyImage
+          src={sheetManage1}
+          alt="Google Sheets trigger setup with a new “Manage trigger data” link below the column header row"
+        />
 
         <P>
           They choose which columns to include, and decide when to refresh and
@@ -225,16 +253,25 @@ const ThirdPartyTriggerPage = () => (
           workflow.
         </P>
 
-        <CaseStudyImage src={sheetManage2} />
+        <CaseStudyImage
+          src={sheetManage2}
+          alt="“Manage trigger data” modal with checkboxes for choosing columns, a link to refresh them, and a preview of the spreadsheet with all four columns included"
+        />
 
         <P>
           As they change their selection, a live preview shows exactly what data
           they’ll have in the workflow.
         </P>
 
-        <CaseStudyImage src={sheetManage3} />
+        <CaseStudyImage
+          src={sheetManage3}
+          alt="“Manage trigger data” modal with the City column unchecked and the preview loading"
+        />
 
-        <CaseStudyImage src={sheetManage4} />
+        <CaseStudyImage
+          src={sheetManage4}
+          alt="“Manage trigger data” modal with the preview updated to show only the three columns still selected"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Impact">

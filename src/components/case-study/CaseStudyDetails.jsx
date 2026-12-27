@@ -29,7 +29,6 @@ const DetailLabel = styled(P)`
 `;
 
 const DetailText = styled(P)`
-  font-weight: 500;
   color: ${COLORS.TEXT};
 `;
 

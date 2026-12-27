@@ -34,6 +34,7 @@ const ActionBuilderPage = () => (
       timeframe="November 2024 - August 2025"
       tags="Interaction design, systems design, developer tooling"
       image={heroImg}
+      imageAlt="Action Builder’s table of custom actions, overlapped by a form for adding an input field to an action"
       bannerSlot={
         <TldrBanner>
           <P>
@@ -89,7 +90,10 @@ const ActionBuilderPage = () => (
           shortened the cycle of building and testing its UI.
         </P>
 
-        <CaseStudyImage src={CAB_AddInputs} />
+        <CaseStudyImage
+          src={CAB_AddInputs}
+          alt="Custom Action Builder form for adding an input field, next to a panel for previewing the action in a specific portal"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Improving the build and publish process">
@@ -99,7 +103,10 @@ const ActionBuilderPage = () => (
           or what the process looked like.
         </P>
 
-        <CaseStudyImage src={CAB_GetStarted_Before} />
+        <CaseStudyImage
+          src={CAB_GetStarted_Before}
+          alt="Original overview page, with three brief steps: assign a gate, build your action, and promote to production"
+        />
 
         <P>
           I wanted to make the tool easier to use so that more product teams
@@ -113,7 +120,10 @@ const ActionBuilderPage = () => (
           can answer their own questions instead of asking my team over Slack.
         </P>
 
-        <CaseStudyImage src={CAB_DevGuide} />
+        <CaseStudyImage
+          src={CAB_DevGuide}
+          alt="Redesigned development guide, with a checklist of build, QA, and production steps that shows what’s done and links to the docs for each task"
+        />
 
         <P>
           My second goal was to help teams create higher quality actions. Our
@@ -129,7 +139,10 @@ const ActionBuilderPage = () => (
           still raise the quality of what they built.
         </P>
 
-        <CaseStudyImage src={CAB_ReviewPanel} />
+        <CaseStudyImage
+          src={CAB_ReviewPanel}
+          alt="Review panel listing an action’s missing required fields, followed by separate sections for warnings and suggestions"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Adding support for agent skills">
@@ -169,7 +182,10 @@ const ActionBuilderPage = () => (
           other internal systems.
         </P>
 
-        <CaseStudyImage src={CAB_System} />
+        <CaseStudyImage
+          src={CAB_System}
+          alt="System diagram of the Custom Action Builder, showing core action settings, the decisions that lead to app or skill settings, and connections to systems outside the tool"
+        />
 
         <P>
           I used the diagram to pitch my development team on a system that would
@@ -199,7 +215,10 @@ const ActionBuilderPage = () => (
           depend on that setting, instead of being required for every action.
         </P>
 
-        <CaseStudyImage src={CustomAction_Schema} />
+        <CaseStudyImage
+          src={CustomAction_Schema}
+          alt="Custom action schema diagram, where the client apps field branches into Workflows and Agents settings, and the contains AI field branches into different execution settings"
+        />
 
         <P>
           I then reworked views across CAB to match. The fields that depend on a
@@ -207,7 +226,10 @@ const ActionBuilderPage = () => (
           so I created a single view for managing all of them.
         </P>
 
-        <CaseStudyImage src={CAB_ClientApp_1} />
+        <CaseStudyImage
+          src={CAB_ClientApp_1}
+          alt="Client apps page with only Workflows selected, showing its settings for object types, category, and card description"
+        />
 
         <P>
           This also made it easier to expand an action later. If it started out
@@ -216,7 +238,10 @@ const ActionBuilderPage = () => (
           views.
         </P>
 
-        <CaseStudyImage src={CAB_ClientApp_2} />
+        <CaseStudyImage
+          src={CAB_ClientApp_2}
+          alt="Client apps page with Agents and Workflows selected, each with its own settings tab and a count of items that need attention"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Finishing touches">
@@ -234,7 +259,10 @@ const ActionBuilderPage = () => (
           extensible platform was paying off.
         </P>
 
-        <CaseStudyImage src={CAB_Skill_Review} />
+        <CaseStudyImage
+          src={CAB_Skill_Review}
+          alt="Review panel warning that a skill’s name doesn’t meet content guidelines, with a suggested alternative and a button to go to the field"
+        />
 
         <P>
           <strong>More context for AI-powered skills.</strong> Some skills call
@@ -243,7 +271,10 @@ const ActionBuilderPage = () => (
           relevant information into CAB as a preview.
         </P>
 
-        <CaseStudyImage src={CAB_LLM_Module} />
+        <CaseStudyImage
+          src={CAB_LLM_Module}
+          alt="Executor page for an AI-powered action, with a preview of the selected LLM module’s details, prompt settings, and prompt template"
+        />
 
         <P>
           <strong>Clearer action details.</strong> The new metadata also needed
@@ -252,9 +283,15 @@ const ActionBuilderPage = () => (
           actions and skills.
         </P>
 
-        <CaseStudyImage src={CAB_Header_Spec} />
+        <CaseStudyImage
+          src={CAB_Header_Spec}
+          alt="Annotated design spec for the action header, with details such as client apps, owner, and IDs in a table, and variations for different action types"
+        />
 
-        <CaseStudyImage src={CAB_Table} />
+        <CaseStudyImage
+          src={CAB_Table}
+          alt="Annotated design spec for the main table of actions, with a new client apps filter and new columns for client apps and AI use"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Impact">

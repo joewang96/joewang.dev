@@ -20,7 +20,7 @@ const Wrapper = styled.div`
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 24px;
 
   ${H1} {
     margin-bottom: 4px;
@@ -38,10 +38,10 @@ const Wrapper = styled.div`
   }
 `;
 
-const CaseStudyHero = ({ title, image }) => (
+const CaseStudyHero = ({ title, image, imageAlt = '' }) => (
   <Wrapper id={INTRO_ID} tabIndex={-1}>
     <H1>{title}</H1>
-    <Image src={image} alt="" />
+    <Image src={image} alt={imageAlt} />
   </Wrapper>
 );
 

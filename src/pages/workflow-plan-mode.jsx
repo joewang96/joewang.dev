@@ -33,6 +33,7 @@ const WorkflowPlanModePage = () => (
       timeframe="April 2026 - September 2026"
       tags="Interaction design, conversational design, AI prototyping, 0 → 1"
       image={heroImg}
+      imageAlt="Breeze Assistant chat asking for help building a workflow, beside a workflow canvas where a pre-lead qualification agent has been added as a step"
       bannerSlot={
         <TldrBanner>
           <P>
@@ -107,7 +108,10 @@ const WorkflowPlanModePage = () => (
           users wouldn’t need to know the difference.
         </P>
 
-        <CaseStudyImage src={agentHubOverview} />
+        <CaseStudyImage
+          src={agentHubOverview}
+          alt="Agent Hub overview page with featured HubSpot agents and a prompt box for building a custom agent or workflow, filled in with “follow up with leads who haven't responded in 5 days”"
+        />
 
         <P>
           I designed contextual entry points to Breeze in the Agent Hub
@@ -116,7 +120,10 @@ const WorkflowPlanModePage = () => (
           building.
         </P>
 
-        <CaseStudyImage src={planFocusMode} />
+        <CaseStudyImage
+          src={planFocusMode}
+          alt="Full-screen conversation where Breeze asks whether to follow up with all new leads or only leads the user owns, with options to pick from or type something else"
+        />
 
         <P>
           That conversation could easily get out of hand. Breeze had to
@@ -159,7 +166,10 @@ const WorkflowPlanModePage = () => (
           </ol>
         </P>
 
-        <CaseStudyImage src={planCardImg} />
+        <CaseStudyImage
+          src={planCardImg}
+          alt="Plan card from Breeze outlining a lead follow-up workflow in three numbered steps, with buttons to approve and build or refine"
+        />
 
         <P>
           I created a framework for what the card should include and how to
@@ -167,7 +177,10 @@ const WorkflowPlanModePage = () => (
           controlled.
         </P>
 
-        <CaseStudyImage src={planCardFramework} />
+        <CaseStudyImage
+          src={planCardFramework}
+          alt="Framework for plan cards, with written content rules, an annotated example card, and a comparison of cards for a standalone workflow, an existing agent, and a new agent"
+        />
 
         <P>
           I paired the framework with example scenarios, each showing a
@@ -177,7 +190,10 @@ const WorkflowPlanModePage = () => (
           also helped us set limits on what the card should show.
         </P>
 
-        <CaseStudyImage src={exampelScenarios} />
+        <CaseStudyImage
+          src={exampelScenarios}
+          alt="Four example scenarios, from a large, complex workflow to one with only a trigger set, each pairing a conversation with the plan card it should generate"
+        />
 
         <P>
           This step mattered most for the customers still to come. Many of our
@@ -202,7 +218,10 @@ const WorkflowPlanModePage = () => (
           could keep working with Breeze in the new space.
         </P>
 
-        <CaseStudyImage src={planTransitionBuilder} />
+        <CaseStudyImage
+          src={planTransitionBuilder}
+          alt="Workflow editor loading on the right while the Breeze conversation stays open on the left, showing the approved plan and a “Building the workflow” status"
+        />
 
         <P>
           When the build finished, Breeze suggested what to do next: test the
@@ -212,7 +231,10 @@ const WorkflowPlanModePage = () => (
           could help with refining as well as planning.
         </P>
 
-        <CaseStudyImage src={planFollowUp} />
+        <CaseStudyImage
+          src={planFollowUp}
+          alt="Finished three-step workflow on the canvas, with Breeze offering to add an action or test the workflow"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Editing with Breeze on the canvas">
@@ -226,7 +248,10 @@ const WorkflowPlanModePage = () => (
           instead.
         </P>
 
-        <CaseStudyImage src={interactiveDrag} />
+        <CaseStudyImage
+          src={interactiveDrag}
+          alt="Dragging a selection box around the “Send email” and “Start workflow” actions on the workflow canvas"
+        />
 
         <P>
           The selected actions appear in a reference block at the top of the
@@ -234,14 +259,20 @@ const WorkflowPlanModePage = () => (
           less to write.
         </P>
 
-        <CaseStudyImage src={interactiveContext} />
+        <CaseStudyImage
+          src={interactiveContext}
+          alt="Two selected actions on the canvas, referenced by name at the top of the Breeze message box above a request to change them"
+        />
 
         <P>
           Once the message is sent, the selected actions switch to an animated
           loading state to show that Breeze is working on them.
         </P>
 
-        <CaseStudyImage src={interactiveLoaderNode} />
+        <CaseStudyImage
+          src={interactiveLoaderNode}
+          alt="The two selected actions replaced by pink loading placeholders on the canvas while Breeze is thinking"
+        />
 
         <P>
           Breeze then summarizes what it changed, in case the edit was large or
@@ -249,7 +280,10 @@ const WorkflowPlanModePage = () => (
           revisions.
         </P>
 
-        <CaseStudyImage src={interactiveCreated} />
+        <CaseStudyImage
+          src={interactiveCreated}
+          alt="Updated workflow that branches on whether the email was opened within 7 days, with a summary of the changes from Breeze"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Impact">

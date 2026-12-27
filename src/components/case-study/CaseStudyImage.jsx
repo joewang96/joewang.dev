@@ -52,7 +52,7 @@ const CaseStudyImage = ({ src, alt = '' }) => {
         aria-haspopup="dialog"
         onClick={() => setIsOpen(true)}
       >
-        <Image src={src} alt="" />
+        <Image src={src} alt={alt} />
       </OpenButton>
       {isOpen && (
         <Lightbox src={src} alt={alt} onClose={() => setIsOpen(false)} />
