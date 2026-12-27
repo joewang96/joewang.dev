@@ -16,7 +16,7 @@ export const PROJECTS = [
   },
   {
     href: PATHS.RUN_AGENT,
-    title: 'Run agent workflow action',
+    title: 'Run AI agents in workflows',
     subtitle:
       'Orchestrate agents to execute work and pass structured data downstream within workflows.',
     imageSrc: runAgentImg,

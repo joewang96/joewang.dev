@@ -42,7 +42,7 @@ const WorkflowPlanModePage = () => (
             plan for them to approve, and builds the automation with them in the
             editor.
           </P>
-          <P>
+          <P as="div">
             <ul>
               <li>
                 45% → 75% of active portals (customer accounts) using Breeze to
@@ -211,15 +211,6 @@ const WorkflowPlanModePage = () => (
         </P>
 
         <CaseStudyImage src={planFollowUp} />
-
-        <P>
-          The user would be able to still do all of these things while in the
-          canvas on their own, but by surfacing these quick actions within the
-          Breeze conversation UI we helped guide the user to their desired end
-          result of an active automation as well as helped them discover they
-          could continue to use Breeze to refine their automation, rather than
-          it just being an up front planning experience.  
-        </P>
       </CaseStudySection>
 
       <CaseStudySection title="Editing with Breeze on the canvas">
@@ -261,7 +252,7 @@ const WorkflowPlanModePage = () => (
 
       <CaseStudySection title="Impact">
         <P>
-          ustomers changed how they build new automations. Before this work,
+          Customers changed how they build new automations. Before this work,
           around 45% of active portals used Breeze to build their automations.
           Afterward, that rose to <strong>75% of active portals</strong>, with
           around{' '}
