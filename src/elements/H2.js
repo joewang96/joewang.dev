@@ -7,7 +7,7 @@ const H2 = styled.h2`
   font-size: ${FONT_SIZE.SECTION_HEAD};
   font-weight: normal;
   color: ${COLORS.TEXT};
-  margin-bottom: 24px;
+  margin-bottom: 32px;
 
   @media (max-width: ${SIZES.BREAK_SM}) {
     font-size: 40px;

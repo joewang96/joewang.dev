@@ -35,9 +35,10 @@ const Wrapper = styled.div`
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 32px;
 
   ${H1} {
+    gap: 28px;
     margin-bottom: 4px;
   }
 
