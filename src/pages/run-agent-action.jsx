@@ -18,7 +18,6 @@ import pocImg3 from '../images/run-agent/runagent_poc_3.png';
 import runAgentSelect from '../images/run-agent/RunAgent_AgentSelect.png';
 import runAgentTwoOutputs from '../images/run-agent/RunAgent_Initial_TwoOutputs.png';
 import runAgentFinal1 from '../images/run-agent/RunAgent_OutputTypes.png';
-import runAgentFinal2 from '../images/run-agent/RunAgent_BlankConfig.png';
 import runAgentFinal3 from '../images/run-agent/RunAgent_GeneratingOutputs.png';
 import runAgentFinal4 from '../images/run-agent/RunAgent_OutputsGenerated.png';
 import runAgentFullResponse from '../images/run-agent/RunAgent_FullResponse_Tooltip.png';
@@ -36,19 +35,32 @@ const RunAgentPage = () => (
       timeframe="October 2025 - December 2025"
       tags="User research, interaction design, AI agent design, rapid prototyping"
       image={heroImg}
+      imageAlt="Run agent action in a workflow, with its list of structured outputs and a form for editing the “Founding date” output"
       bannerSlot={
         <TldrBanner>
           <P>
-            I led design for agent orchestration within HubSpot workflows,
-            utilizing rapid customer feedback to quickly iterate on an initial
-            MVP alongside my engineering team and shape how data would pass
-            between agents and the workflow.
+            I led design for running and orchestrating AI agents inside HubSpot
+            workflows. Starting from an engineering proof of concept, I used
+            quick rounds of customer feedback to iterate with my engineering
+            team and shape how data passes between an agent and the rest of a
+            workflow.
           </P>
-          <P>
-            My changes resonated with customers, leading to steady growth in
-            agent usage in the months following the update and paving the way
-            for 10% of new workflows using agents during the launch of our new
-            agentic automation builder.
+          <P as="div">
+            <ul>
+              <li>
+                <strong>~31,000 action executions</strong> in the first full
+                month of public beta
+              </li>
+              <li>
+                <strong>10% of active workflows</strong> using the action by
+                August 2026
+              </li>
+              <li>
+                <strong>Steady growth in agent usage</strong> in the months
+                after the update, ahead of the launch of our new agentic
+                automation builder
+              </li>
+            </ul>
           </P>
         </TldrBanner>
       }
@@ -56,304 +68,294 @@ const RunAgentPage = () => (
     >
       <CaseStudySection title="Background">
         <P>
-          In September 2025, HubSpot launched Agent Studio into public beta
-          during their annual INBOUND conference. This release would allow
-          customers to create their own custom agents within HubSpot, utilizing
-          context from the CRM to do work for them.
+          In September 2025, HubSpot launched Agent Studio into public beta at
+          INBOUND, its annual conference. Customers could now create custom
+          agents that used context from their CRM to do work for them.
         </P>
       </CaseStudySection>
 
       <CaseStudySection title="Problem">
         <P>
-          Adoption and usage of custom agents was fairly low after the public
-          beta release. Customers were able to run their agents manually and
-          based on some simple triggers, but lacked flexibility with how these
-          agents are run automatically and how agents can be orchestrated
+          Adoption of custom agents was fairly low after the beta release.
+          Customers could run agents manually or from a few simple triggers, but
+          they had little flexibility in how agents ran automatically or worked
           together.
         </P>
+
         <P>
-          My team’s plan to address this was to build into HubSpot’s Workflows
-          product as the way to automate and orchestrate agents. However, there
-          was tension with how workflows and agents function: workflows relied
-          on strict, predictable data schemas where each step is set by the user
-          while agents are non-deterministic and can provide different data
-          across each run.
+          My team planned to solve this by making Workflows, HubSpot’s
+          automation tool, the place to automate and orchestrate agents. The
+          challenge was that the two work very differently. Each step in a
+          workflow is set by the user and passes predictable data to the next.
+          An agent can return something different every time it runs.
         </P>
+
         <P>
-          Since workflows relied on known outputs for their actions to properly
-          pass data between each step, we needed a way to convert an agent’s
-          non-deterministic response into something that’d be usable by standard
-          deterministic workflow actions.
+          We needed a way to turn an agent’s unpredictable response into data
+          that standard workflow actions could use.
         </P>
       </CaseStudySection>
 
       <CaseStudySection title="Initial proof of concept">
         <P>
-          Before joining this project, the engineering team had spun up an
-          initial proof of concept (POC) version of the action to start working
-          through some of the technical pieces to integrate our custom agents
-          and workflows platforms.
+          Before I joined the project, the engineering team had built a proof of
+          concept (POC) to work through the technical side of connecting agents
+          and workflows.
         </P>
 
-        <CaseStudyImage src={pocImg1} />
+        <CaseStudyImage
+          src={pocImg1}
+          alt="Proof of concept for the Run agent action, with a dropdown open to choose which agent to execute"
+        />
 
         <P>
-          Since agents were a new technology to the HubSpot product at the time,
-          I decided to conduct user interviews with our customers to learn more
-          about their mental models and expectations for agentic features within
-          HubSpot.
+          Agents were still new to HubSpot, so I wanted to understand customers’
+          mental models and expectations before we went further. I also knew
+          that customer feedback would help get buy-in from the team for changes
+          that might affect how the code was architected. I decided to put the
+          POC in front of customers right away and iterate quickly as we
+          learned.
         </P>
 
-        <P>
-          Knowing the feedback we uncover during said research would help get
-          buy-in from the rest of the team for aspects that might require a more
-          involved change to how the code was currently architected, I decided
-          to start a user testing plan with this engineering POC, and quickly
-          iterate as we gain insights.
-        </P>
+        <CaseStudyImage
+          src={pocImg2}
+          alt="Proof of concept with the Company Research Agent selected, showing a required company name field and a collapsed “Action outputs” section"
+        />
 
-        <CaseStudyImage src={pocImg2} />
-
-        <CaseStudyImage src={pocImg3} />
+        <CaseStudyImage
+          src={pocImg3}
+          alt="Proof of concept with “Action outputs” expanded, listing technical names such as hs_execution_state and text_response"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Research approach">
-        <P>
-          Going into the user research sessions, I had three main objectives I
-          wanted to focus on:
-        </P>
+        <P>I had three goals for the research:</P>
 
         <P as="div">
           <ol>
             <li>
-              Gather initial feedback on our POC solution to identify top areas
-              of confusion, since agents aren’t something most customers would
-              have a lot of familiarity with
+              <strong>Find the confusion.</strong> See where customers struggled
+              with the POC, since most wouldn’t be very familiar with agents.
             </li>
             <li>
-              Understand how customers would ideally like to use agents to
-              ensure we are meeting real customer needs
+              <strong>Understand real needs.</strong> Learn how customers would
+              ideally like to use agents.
             </li>
             <li>
-              Learn how customers view the relationship between traditional
-              workflows and custom agents to ensure customers can easily
-              navigate between and use both products effectively
+              <strong>Connect the two products.</strong> Learn how customers saw
+              the relationship between workflows and agents, so they could move
+              between both easily.
             </li>
           </ol>
         </P>
 
         <P>
-          I was able to recruit 7 participants for my research, consisting of 5
-          customers and 2 HubSpot partners. All participants had created at
-          least 1 custom agent, but had different usage ranges of workflows. I
-          also recruited for different levels of familiarity with AI agents,
-          ranging from HubSpot being their introduction to agents to having
-          built out agents in separate products like Claude and ChatGPT.
+          I recruited 7 participants: 5 customers and 2 HubSpot partners. All
+          had created at least one custom agent, but their experience with
+          workflows varied. So did their experience with AI, from people who
+          first met agents in HubSpot to people who had built them in tools like
+          Claude and ChatGPT.
         </P>
 
         <P>
-          The interviews consisted of two parts: a semi-structured interview and
-          unboxing experience to get initial reactions and feedback using the
-          action. Because the purpose of this research was to help bring in
-          customer perspective early to shape the direction we go with this
-          feature, I didn’t think a full on usability test was the best fit for
-          my team’s needs.
+          Each session combined a semi-structured interview with an unboxing
+          exercise to capture first reactions to the action. I chose this over a
+          full usability test because the goal was to bring in the customer’s
+          perspective early, while we could still shape the direction.
         </P>
       </CaseStudySection>
 
       <CaseStudySection title="Research takeaways">
         <P>
-          After the first round of interviewing customers two main takeaways
-          emerged:
-        </P>
-
-        <P as="div">
-          <ol>
-            <li>
-              We validated our hypothesis that Workflows should be where
-              customers go to orchestrate their agents. 
-            </li>
-            <li>
-              Understanding how an agent’s instructions relate to the data
-              that’s outputted and accessible by the Run agent action was the
-              most difficult part to grasp.
-            </li>
-          </ol>
+          <strong>
+            Workflows was the right home for orchestrating agents.
+          </strong>{' '}
+          This validated our hypothesis. Customers told us the workflow canvas
+          would let them reuse agents with different triggers and pass data
+          between them, as they would with any other action. Building on a tool
+          they already knew, and one with high adoption, would also give the
+          feature a wider reach.
         </P>
 
         <P>
-          Customers told us the workflow canvas would give them flexibility to
-          reuse agents in different scenarios, such as being run off of
-          different triggers, and gave them power to pass data between agents,
-          like you would any other action. Being able to make use of customer’s
-          familiarity with the Workflows tool for agent orchestration would
-          ultimately give this feature a wider reach and make use of Workflows
-          high adoption.
+          <strong>Outputs were the hardest part to grasp.</strong> Customers
+          struggled to see how an agent’s instructions related to the data the
+          action made available to the rest of the workflow.
         </P>
 
         <P>
-          We also uncovered two main buckets of agent jobs: content generation
-          and data manipulation. These agent archetypes were a common link
-          between what our customers were trying to set up in their own portal,
-          and gave me a way to simplify the action.
+          We also found that the agents customers wanted to build fell into two
+          main groups: <strong>content generation</strong> and{' '}
+          <strong>data manipulation</strong>. That gave me a way to simplify the
+          action.
         </P>
       </CaseStudySection>
 
       <CaseStudySection title="First iteration and validation">
         <P>
-          Based on the research I went ahead and made a round of revisions to
-          the Run agent action. I cleaned up the UI of the action heavily,
-          standardizing agent presentation and simplifying content.
+          I started by cleaning up the action’s UI, standardizing how agents
+          were presented and simplifying the content.
         </P>
 
-        <CaseStudyImage src={runAgentSelect} />
+        <CaseStudyImage
+          src={runAgentSelect}
+          alt="Redesigned agent dropdown, listing each agent with its icon, name, and creator"
+        />
 
         <P>
-          Looking at outputs, our first POC version of the action oversimplified
-          the link between what instructions are passed to the agent and how
-          that affects what data it returns to the workflow.
+          The bigger issue was outputs. The POC oversimplified the link between
+          the instructions an agent receives and the data it returns. Rather
+          than keep that hidden, I built steps into the setup that gradually
+          showed how data moves between the agent and the workflow. I also split
+          outputs into two sections, default and custom, to make the difference
+          clearer.
         </P>
 
-        <P>
-          Rather than keep this behavior hidden to the customer, I decided we
-          should bake in steps to the action’s setup that would help gradually
-          inform the user how data is flowing between the agent and the
-          workflow. I broke up the outputs into two separate sections, to better
-          clarify the difference between default and custom outputs.
-        </P>
-
-        <CaseStudyImage src={runAgentTwoOutputs} />
+        <CaseStudyImage
+          src={runAgentTwoOutputs}
+          alt="First iteration of the Run agent action, with outputs split into “Default outputs” and “Custom agent outputs” sections"
+        />
 
         <P>
-          While this tested better than the initial version, the Outputs section
-          still proved overwhelming for our customers. Giving customers both the
-          default full agent response and a way to define a custom output schema
-          proved confusing, ultimately complicating the agent setup process too
-          much.
+          This tested better than the POC, but the outputs section was still
+          overwhelming. Offering both the full agent response and a way to
+          define custom outputs made setup too complicated.
         </P>
       </CaseStudySection>
 
-      <CaseStudySection title="Exploring outputs on the agent definition">
+      <CaseStudySection title="Exploring a different approach">
         <P>
-          As an alternative option to the current design direction, I explored
-          what it could look like to have structured outputs be a native concept
-          on the agent definition itself.
+          As an alternative, I explored defining structured outputs on the agent
+          itself, instead of in the workflow.
         </P>
 
-        <CaseStudyImage src={agentBuilderOutput1} />
+        <CaseStudyImage
+          src={agentBuilderOutput1}
+          alt="Agent Builder with a new “What data this agent returns” section, which has no recommended outputs because the agent has no instructions yet"
+        />
 
         <P>
-          This option added a new section for “What data this agent returns”,
-          which allowed for either manual entry of outputs if the customer knew
-          how they wanted to configure the agent ahead of time, or by suggesting
-          outputs based on the agent’s instructions in an above section.
+          A new section, “What data this agent returns,” let customers add
+          outputs manually if they already knew what they wanted. Otherwise, it
+          suggested outputs based on the agent’s instructions.
         </P>
 
-        <CaseStudyImage src={agentBuilderOutput2} />
+        <CaseStudyImage
+          src={agentBuilderOutput2}
+          alt="Agent Builder recommending five outputs based on the agent’s instructions, including release date, developer, and average rating"
+        />
 
         <P>
-          The customer would be able to accept either specific outputs, if they
-          only wanted certain ones, or be able to easily add all suggested
-          outputs with a single click.
+          Customers could pick individual suggestions or add them all with one
+          click.
         </P>
 
-        <CaseStudyImage src={agentBuilderOutput3} />
+        <CaseStudyImage
+          src={agentBuilderOutput3}
+          alt="Agent Builder after all five recommended outputs have been added to the data the agent returns"
+        />
 
         <P>
-          I presented these options alongside the original directions and
-          iterations shown previously to the team in charge of the Agent
-          Builder, and the group ultimately decided to keep structured outputs
-          tied to an agent’s use in Workflows. HubSpot’s custom agents were
-          originally built and positioned around a more conversational
-          experience and the non-deterministic nature was a real boon for that
-          sort of experience, compared to a stricter output schema we’d need for
-          use in a workflow.
+          I presented this alongside the earlier iterations to the team in
+          charge of the Agent Builder. Together, we decided to keep structured
+          outputs in Workflows. HubSpot’s custom agents were designed around
+          conversation, where varied responses are a strength, and a strict
+          output format would have worked against that.
         </P>
 
         <P>
-          After reaching that decision with the Agent Builder team, I went back
-          to iterate and improve upon the original direction for the Run agent
-          action.
+          With that settled, I went back to improving the original direction.
         </P>
       </CaseStudySection>
 
       <CaseStudySection title="Final solution">
         <P>
-          To address complexity with the output step, I simplified it by having
-          the user choose what they’d expect in the agent’s response: either a
-          full rich text response, aimed at the content generation use case, or
-          a structured format aimed at the data manipulation use case where the
-          customer would want to use those different data outputs in the
-          proceeding workflow actions.
+          I simplified the output step to one choice, based on the two groups
+          from the research: what kind of response do you expect from this
+          agent?
         </P>
 
-        <CaseStudyImage src={runAgentFinal1} />
-
-        <P>
-          Breaking out those two output formats allowed the user to focus on
-          only what was needed for their use case. While this didn’t give as
-          full flexibility, it better matched the jobs customers used custom
-          agents for and made output setup a lot more focused and clear.
+        <P as="div">
+          <ul>
+            <li>
+              <strong>Text response</strong>, for content generation
+            </li>
+            <li>
+              <strong>Structured data</strong>, for data manipulation, where
+              later steps in the workflow use each output separately
+            </li>
+          </ul>
         </P>
 
-        <CaseStudyImage src={runAgentFullResponse} />
+        <CaseStudyImage
+          src={runAgentFinal1}
+          alt="Final Run agent action with the “Agent response format” dropdown open, offering a text response or structured data"
+        />
 
         <P>
-          Full rich text response would require no additional setup for the
-          user, being able to use whatever text response the agent gives back by
-          default. The structured data outputs required one more step to work —
-          additional instructions passed to the agent at runtime to have it map
-          the data it generates in its run into the correct final format.
-        </P>
-
-        <CaseStudyImage src={runAgentFinal2} />
-
-        <P>
-          This piece was important because it gave the customer flexibility in
-          how their agent was used in a workflow without degrading the
-          experience for manual runs, in which the rich text response was a
-          better experience since the user was present to review what the agent
-          did.
-        </P>
-
-        <CaseStudyImage src={runAgentFinal3} />
-
-        <P>
-          Rather than put the burden on the user to write these instructions, I
-          wanted to use the context we already had at this point based on the
-          agent that is being run and the rest of the steps in the workflow to
-          generate a first pass at outputs for the user.
-        </P>
-
-        <CaseStudyImage src={runAgentFinal4} />
-
-        <P>
-          Finally, when editing the outputs we gave the user a way to provide
-          additional instructions for what kind of data the output represents.
-          This helped users have a better grasp of how the agent would know how
-          to fill in the outputs correctly, and gave an opportunity for users to
-          ensure higher accuracy with agent outputs.
+          This gave up some flexibility, but it matched the jobs customers used
+          agents for and let them focus only on what they needed.
         </P>
 
         <P>
-          As part of generating the agent outputs, this was done for the user
-          rather than having them write it out from scratch.
+          A text response needs no extra setup: the workflow uses whatever the
+          agent returns.
         </P>
 
-        <CaseStudyImage src={runAgentOutputsConfig} />
+        <CaseStudyImage
+          src={runAgentFullResponse}
+          alt="Text response format selected, with a single “Full agent response” output and a popover explaining what it contains"
+        />
+
+        <P>
+          Structured data needs one more step. When the agent runs, it gets
+          additional instructions for mapping its results into the right format.
+          Because those instructions apply only within the workflow, manual runs
+          keep the text response, which works better when someone is there to
+          review it.
+        </P>
+
+        <P>
+          I didn’t want to put the burden of writing those instructions on the
+          user. We already knew which agent was running and what the other steps
+          in the workflow were, so we used that context to generate a first pass
+          at the outputs.
+        </P>
+
+        <CaseStudyImage
+          src={runAgentFinal3}
+          alt="Structured data format selected, with a loading placeholder while outputs are generated"
+        />
+
+        <CaseStudyImage
+          src={runAgentFinal4}
+          alt="Five generated outputs for a company research agent, such as CEO and founding date, with buttons to edit, delete, regenerate, or add more"
+        />
+
+        <P>
+          Each output also comes with a generated description of the data it
+          should return, which users can edit. This helps them understand how
+          the agent will fill in each output, and gives them a way to improve
+          its accuracy.
+        </P>
+
+        <CaseStudyImage
+          src={runAgentOutputsConfig}
+          alt="“Edit output” popover for the founding date, with fields for its name, a description of the data to return, and its data format"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Impact">
         <P>
-          The result of my work on the Run agent action resulted in steady
-          growth in customers using custom agents and laid the groundwork for
-          future adoption of agentic automation features. 
+          The Run agent action led to steady growth in customers using custom
+          agents, and laid the groundwork for the agentic automation features
+          that followed.
         </P>
+
         <P>
-          We saw <strong>~31,000 action executions</strong> within the first
-          full month of the action entering public beta. By August 2026 we saw{' '}
-          <strong>10% of active workflows</strong> were using the Run agent
-          action.
+          We saw <strong>~31,000 action executions</strong> in the action’s
+          first full month in public beta. By August 2026,{' '}
+          <strong>10% of active workflows</strong> were using it.
         </P>
       </CaseStudySection>
     </CaseStudyBody>

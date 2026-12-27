@@ -35,17 +35,26 @@ const ThirdPartyTriggerPage = () => (
       timeframe="January 2026 - April 2026"
       tags="Interaction design, platform design, systems thinking, app integrations"
       image={heroImg}
+      imageAlt="Google Sheets chosen from a list of connected apps, a Google sign-in window, and a workflow that starts when a Google Sheet row is added or updated"
       bannerSlot={
         <TldrBanner>
           <P>
-            I led design for how the Automation Product Group at HubSpot could
-            support third-party triggers, considering different auth flows and
-            how users would be able to use their data within the workflow.
+            I led design for third-party triggers in HubSpot, which let
+            customers start a workflow from an event in another app. I designed
+            how customers find an app, connect an account, and choose which of
+            its data to use in their workflow.
           </P>
-          <P>
-            This led to over 120 third-party apps supporting workflow triggers
-            and 10% of workflows in our new builder for Agent Hub using
-            third-party triggers.
+          <P as="div">
+            <ul>
+              <li>
+                <strong>120+ third-party apps</strong> supporting workflow
+                triggers
+              </li>
+              <li>
+                <strong>~10% of all workflows</strong> created in our new
+                builder using third-party triggers
+              </li>
+            </ul>
           </P>
         </TldrBanner>
       }
@@ -53,252 +62,232 @@ const ThirdPartyTriggerPage = () => (
     >
       <CaseStudySection title="Background">
         <P>
-          In 2026 the Automation Product Group at HubSpot was reimagining what
-          automation could look like inside of HubSpot. We were building a brand
-          new agentic workflow builder, aimed at allowing HubSpot customers to
-          automate any of their business processes, regardless of if their data
-          lived in HubSpot or outside of it.
+          In 2026, HubSpot’s Automation Product Group was building a new agentic
+          workflow builder. The goal was to let customers automate any business
+          process, whether their data lived in HubSpot or somewhere else.
         </P>
+
         <P>
-          This shift to “data-driven” automation relied on expanding our catalog
-          of available triggers to support third-party sources. I worked as part
-          of the Automation team to design how these third-party triggers would
-          fit into our platform and how we could make the connection process for
-          these integrations fast and simple.
+          That meant expanding our catalog of triggers, the events that start a
+          workflow, to include third-party sources. I worked with the Automation
+          team to design how these triggers would fit into our platform, and how
+          to make connecting an app fast and simple.
         </P>
       </CaseStudySection>
 
       <CaseStudySection title="Problem">
         <P>
-          Up until this point, the Workflows tool was built around automating
-          the data that lives inside of HubSpot. It did a good job at letting
-          customers build out automations for triggers like added to a segment,
-          form submissions, or CRM property updates — all things that revolved
-          around a central HubSpot object type.
+          Until then, Workflows was built around data inside HubSpot. It worked
+          well for triggers like form submissions or CRM property updates, which
+          all relate to a central HubSpot object. But we knew many customers
+          also had data in other apps, and they often had to use other
+          automation tools to fill the gap.
         </P>
-        <P>
-          However, the team and I know many of our customers have data that
-          lives in various third-party apps and tools, and this reliance on CRM
-          object data often forces customers to use other automation tools to
-          fill the gaps in what we could automate.
-        </P>
-        <P>
-          The problem I aimed to solve was building out a system for third-party
-          or external triggers that could hook into our automation system,
-          without needing to be tied to HubSpot’s data model.
-        </P>
-        <P>
-          As part of this broader reimagining of the Workflows product I also
-          set out to modernize the authentication experience for these
-          third-party apps, by both streamlining the experience to remove
-          friction for the user and to support easier switching of which account
-          to use for said trigger.
+
+        <P>I set out to solve two problems:</P>
+
+        <P as="div">
+          <ol>
+            <li>
+              <strong>Supporting data from outside HubSpot.</strong> We needed a
+              system for third-party triggers that worked with our automation
+              tools without being tied to HubSpot’s data model.
+            </li>
+            <li>
+              <strong>Modernizing how accounts connect.</strong> I wanted to
+              remove friction from authentication and make it easier to switch
+              which account a trigger uses.
+            </li>
+          </ol>
         </P>
       </CaseStudySection>
 
       <CaseStudySection title="In-context discovery">
         <P>
-          HubSpot has a large App Marketplace where various integrations are
-          displayed to the customer that they can install in their portal. While
-          that gives a central spot to view everything offered, it includes all
-          available integrations, regardless of if they support specific
-          workflow functionality.
-        </P>
-        <P>
-          For this experience I wanted to have a contextual library of available
-          integration triggers that the user can easily choose from when
-          deciding how to trigger their automation, regardless of whether they
-          have already installed it or not. That way they could naturally
-          discover new functionality without having to search it out in a
-          different part of the product.
-        </P>
-        <P>
-          The solution I went with gave Apps its own tab in the trigger panel,
-          breaking down integrations into two sections: Connected apps where we
-          could elevate integrations they have already installed for quick
-          access and a full list of all available apps that included workflow
-          triggers.
+          HubSpot’s App Marketplace shows every available integration, whether
+          or not it works with workflows. I wanted customers to see the relevant
+          apps while choosing a trigger, including ones they hadn’t installed
+          yet, so they could discover new options without leaving the workflow.
         </P>
 
-        <CaseStudyImage src={triggerAppCatalog} />
+        <P>
+          I gave apps their own tab in the trigger panel, with two sections:{' '}
+          <strong>Connected apps</strong>, for quick access to what customers
+          already use, and <strong>All apps</strong>, listing every app with
+          workflow triggers.
+        </P>
+
+        <CaseStudyImage
+          src={triggerAppCatalog}
+          alt="“Choose trigger” panel open to the Apps tab, with Google Sheets under “Connected apps” and Slack, Shopify, Asana, and Mailchimp under “All apps”"
+        />
 
         <P>
-          This made it very convenient for users to find the integration they
-          wanted since this contextual app library made it possible for us to
-          include apps that the user hasn’t installed yet in their trigger
-          search results, rather than only showing them what they have installed
-          and force them to go to a different part of the product to do that
-          browsing.
+          Trigger search also includes apps the customer hasn’t installed, so
+          they no longer need to browse for them in a different part of the
+          product.
         </P>
       </CaseStudySection>
 
       <CaseStudySection title="Quick and easy authentication">
         <P>
-          Once the user finds the trigger they want to use, the next step will
-          be connecting their account. Connected apps in HubSpot are managed in
-          their own part of the product, but for this to work how we’d ideally
-          want in Workflows we’d need to be able to keep our user focused on
-          their task and not bounce them around to different pages.
-        </P>
-        <P>
-          Before this project, it was also typical for customers to need to
-          install the integration into their HubSpot portal before they can make
-          use of the feature within the workflow. This had the downside of
-          making it hard for a customer to plan out their workflow if they
-          didn’t have full admin privileges to install new integrations for
-          their entire portal — something that I saw was fairly common.
-        </P>
-        <P>
-          The solution I went for treated the authentication account as just
-          another field in the trigger setup, something that the user would be
-          able to have fully visibility into which account is in use while also
-          giving them flexibility to swap which account to use across their
-          different workflows.
-        </P>
-
-        <CaseStudyImage src={triggerPreAuth} />
-
-        <P>
-          The customer would be able to complete the authentication step (OAuth
-          in most of our integrations) while remaining in context of the
-          workflow, keeping them on track rather than introducing friction by
-          having them go somewhere else to manage the account connection.
-        </P>
-
-        <CaseStudyImage src={triggerOauth} />
-
-        <P>
-          One thing to note is that not every user in a HubSpot portal might
-          have permissions to connect new accounts, and is something admins can
-          grant to certain users or roles.
+          Once a customer picks a trigger, they need to connect an account.
+          HubSpot manages connected apps in a separate part of the product, and
+          customers typically had to install an integration there before they
+          could use it in a workflow. That pulled them away from their task. It
+          also made it hard to even plan a workflow without the admin access to
+          install integrations, which I saw was fairly common.
         </P>
 
         <P>
-          To ensure we’d be able to handle this, I mapped out the different
-          states we’d need to consider. This included cases such as having
-          existing accounts the user could select while lacking permissions to
-          install new, as well as having no accounts available and having to
-          request an admin to connect the integration for you.
+          I made the connected account just another field in the trigger setup.
+          Customers can always see which account is in use, and can choose a
+          different one for each workflow.
         </P>
 
-        <CaseStudyImage src={triggerSpecSheet} />
+        <CaseStudyImage
+          src={triggerPreAuth}
+          alt="Google Sheets trigger setup with a “Connected account” field that has no accounts available and a link to connect one"
+        />
 
         <P>
-          To ensure our platform would be extensible regardless of
-          authentication mechanism the integration supported, I designed
-          additional components to handle API or other access keys that we’d get
-          from the user and encrypt and store on our servers.
+          They also sign in without leaving the workflow, using OAuth for most
+          integrations.
         </P>
+
+        <CaseStudyImage
+          src={triggerOauth}
+          alt="Google sign-in window open over the workflow editor while the “Connected account” field shows that it’s connecting"
+        />
 
         <P>
-          These would use the same connected account field, but swap out the
-          embedded OAuth panel for a modal component we render.
+          Not everyone has permission to connect new accounts, so I mapped out
+          the states the field needed to handle. For example, a user might be
+          able to choose an existing account but not add a new one, or might
+          have no accounts available and need to ask an admin to connect one.
         </P>
 
-        <CaseStudyImage src={triggerApiKey} />
+        <CaseStudyImage
+          src={triggerSpecSheet}
+          alt="Component spec for the connected account field, showing its states with and without accounts available, including connecting, errors, and missing permissions"
+        />
+
+        <P>
+          Some apps use API or other access keys instead of OAuth. To keep the
+          platform extensible, I designed components for these too. They use the
+          same connected account field, but open a HubSpot modal where the user
+          enters a key, which is encrypted and stored on our servers.
+        </P>
+
+        <CaseStudyImage
+          src={triggerApiKey}
+          alt="HubSpot modal for connecting an Anthropic account, with an API key field and instructions for finding the key"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Designing for dynamic data structures">
         <P>
-          “Sheet-like apps”, such as Google Sheets or Airtable, posed an
-          interesting problem where there is no predefined data schema, such as
-          in most of our other workflow triggers and actions.
-        </P>
-        <P>
-          Instead, the selection the user makes during trigger setup will impact
-          what data outputs would be available later on in the workflow, which
-          could even change if the sheet is edited later on.{' '}
+          Apps like Google Sheets and Airtable posed an interesting problem.
+          Most workflow triggers have a predefined data structure, but a
+          spreadsheet doesn’t. What the user selects during setup determines
+          what data is available later in the workflow, and that can change
+          whenever the sheet is edited.
         </P>
 
-        <CaseStudyImage src={sheetSelect} />
-
-        <P>
-          My approach to this was to use the dedicated asset picker from the
-          integration to choose the main asset being selected, in this case the
-          spreadsheet. This allowed us to mirror the organization the user had
-          in their account to aid in findability.
-        </P>
-
-        <CaseStudyImage src={sheetModal} />
+        <CaseStudyImage
+          src={sheetSelect}
+          alt="Google Sheets trigger setup with an account connected and no spreadsheet selected yet"
+        />
 
         <P>
-          Once that was selected, we used progressive disclosure to have the
-          user make the remaining follow-up selections as needed. In the case of
-          Google Sheets this means choosing the specific Sheet to use as well as
-          a way to select which row was dedicated for column headers.
+          I started with the app’s own file picker for choosing the spreadsheet.
+          It mirrors how files are organized in the user’s account, which makes
+          the right one easier to find.
         </P>
 
-        <CaseStudyImage src={triggerConfigured} />
+        <CaseStudyImage
+          src={sheetModal}
+          alt="Google’s file picker open over the workflow editor, showing a grid of spreadsheets to choose from"
+        />
+
+        <P>
+          From there, I used progressive disclosure to show each remaining
+          choice only when it was needed. For Google Sheets, that means choosing
+          the specific sheet, then the row that contains the column headers.
+        </P>
+
+        <CaseStudyImage
+          src={triggerConfigured}
+          alt="Completed Google Sheets trigger setup, with the spreadsheet, sheet, and column header row all selected"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Managing spreadsheet data over time">
         <P>
-          Once we had these designs in place and built out, we began testing
-          with customers as part of an alpha experience, before a broader public
-          beta update (which included updated designs to the editor shell).
+          We tested these designs with customers in an alpha before the wider
+          public beta. That surfaced something I hadn’t caught: what should
+          happen when someone adds a column to the spreadsheet?
         </P>
 
         <P>
-          One thing I didn’t catch initially that started to emerge was how to
-          best handle change management of the spreadsheet as columns are added
-          to the spreadsheet. At that point, column additions to the sheet would
-          immediately update the schema, and cause trigger events to fire.
+          At that point, a new column immediately updated the trigger’s data and
+          could start the workflow. This kept everything up to date, but it also
+          meant users were silently opted in to changes from columns that didn’t
+          exist when they set up the trigger.
         </P>
 
         <P>
-          While this kept things up to date, it meant that the user silently
-          opted in to listen to data changes from columns that the user wasn’t
-          aware of when first setting up the trigger.
+          I designed a way for users to manage which data their trigger
+          includes.
         </P>
 
-        <CaseStudyImage src={sheetManage1} />
+        <CaseStudyImage
+          src={sheetManage1}
+          alt="Google Sheets trigger setup with a new “Manage trigger data” link below the column header row"
+        />
 
         <P>
-          Due to the dynamic nature of the sheet’s data and how that affects
-          derived outputs for the trigger, I designed an experience for those
-          types of apps to allow the user to better manage which range of cells
-          to include in their trigger data.
+          They choose which columns to include, and decide when to refresh and
+          pull in new ones. Asking for that extra step was reasonable, because
+          using a new column would already mean coming back to edit the
+          workflow.
         </P>
 
-        <CaseStudyImage src={sheetManage2} />
+        <CaseStudyImage
+          src={sheetManage2}
+          alt="“Manage trigger data” modal with checkboxes for choosing columns, a link to refresh them, and a preview of the spreadsheet with all four columns included"
+        />
 
         <P>
-          In this experience they’d be able to decide when they want to refresh
-          and pull in new column data, as actually using that data downstream in
-          the workflow would already require the user to come back and make
-          edits to the workflow.
+          As they change their selection, a live preview shows exactly what data
+          they’ll have in the workflow.
         </P>
 
-        <CaseStudyImage src={sheetManage3} />
+        <CaseStudyImage
+          src={sheetManage3}
+          alt="“Manage trigger data” modal with the City column unchecked and the preview loading"
+        />
 
-        <P>
-          As the user made updates to their data selection, the preview would
-          live update and ensure they had an accurate representation of the data
-          they’d be able to use in the workflow.
-        </P>
-
-        <CaseStudyImage src={sheetManage4} />
+        <CaseStudyImage
+          src={sheetManage4}
+          alt="“Manage trigger data” modal with the preview updated to show only the three columns still selected"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Impact">
         <P>
-          Once we hit public beta in July 2026 we saw{' '}
-          <strong>
-            ~10% of all workflows created in the new builder using third-party
-            triggers
-          </strong>
-          . We also were able to greatly increase the amount of use cases
-          customers could automate by supporting{' '}
-          <strong>120+ apps with third party triggers</strong>, ensuring
-          customers can remain within our ecosystem rather than turn to external
-          tools to solve for missing functionality
+          After the public beta launched in July 2026,{' '}
+          <strong>~10% of all workflows created in the new builder</strong> used
+          third-party triggers. With <strong>120+ apps</strong> supported,
+          customers could automate many more of their processes within HubSpot
+          instead of turning to other tools.
         </P>
+
         <P>
-          While my time at HubSpot concluded before I could pull more
-          quantitative metrics, I would have compared the median time to
-          complete the task between these new third party triggers and the rest
-          of our triggers to identify any steps that proved difficult for our
-          users and focus on improvements to that part of the flow.
+          I left HubSpot before I could gather more quantitative data. My next
+          step would have been to compare the median time to set up a
+          third-party trigger with our other triggers, find the steps where
+          users struggled, and improve those first.
         </P>
       </CaseStudySection>
     </CaseStudyBody>

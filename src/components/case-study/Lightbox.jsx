@@ -159,7 +159,7 @@ const Lightbox = ({ src, alt, onClose }) => {
           <FittedImage
             ref={imageRef}
             src={src}
-            alt=""
+            alt={alt}
             style={
               zoom
                 ? { width: zoom.width, maxWidth: 'none', maxHeight: 'none' }

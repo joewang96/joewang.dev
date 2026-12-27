@@ -13,7 +13,7 @@ export const getSectionId = (title) =>
 const Wrapper = styled.section`
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 24px;
   scroll-margin-top: ${SIZES.SCROLL_MARGIN};
   outline: none;
 

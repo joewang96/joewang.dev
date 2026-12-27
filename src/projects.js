@@ -16,14 +16,14 @@ export const PROJECTS = [
   },
   {
     href: PATHS.RUN_AGENT,
-    title: 'Run agent workflow action',
+    title: 'Run AI agents in workflows',
     subtitle:
       'Orchestrate agents to execute work and pass structured data downstream within workflows.',
     imageSrc: runAgentImg,
   },
   {
     href: PATHS.THIRD_PARTY_TRIGGER,
-    title: 'Third party workflow triggers',
+    title: 'Third-party workflow triggers',
     subtitle:
       'Automate business processes that start from app triggers outside of HubSpot.',
     imageSrc: triggerImg,

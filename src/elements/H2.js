@@ -10,7 +10,6 @@ const H2 = styled.h2`
   margin-bottom: 32px;
 
   @media (max-width: ${SIZES.BREAK_SM}) {
-    margin-bottom: 28px;
     font-size: 40px;
   }
 `;

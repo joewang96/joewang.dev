@@ -22,6 +22,7 @@ import interactiveDrag from '../images/plan-mode/interactivemode-drag.png';
 import interactiveContext from '../images/plan-mode/interactivemode-selection-context.png';
 import interactiveLoaderNode from '../images/plan-mode/interactivemode-loader-node.png';
 import interactiveCreated from '../images/plan-mode/interactivemode-create.png';
+import planTransitionBuilder from '../images/plan-mode/planmode-transition-builder.png';
 
 const WorkflowPlanModePage = () => (
   <Layout>
@@ -32,19 +33,30 @@ const WorkflowPlanModePage = () => (
       timeframe="April 2026 - September 2026"
       tags="Interaction design, conversational design, AI prototyping, 0 → 1"
       image={heroImg}
+      imageAlt="Breeze Assistant chat asking for help building a workflow, beside a workflow canvas where a pre-lead qualification agent has been added as a step"
       bannerSlot={
         <TldrBanner>
           <P>
-            I led design for a conversational building experience to help users
-            create and manage their automations with AI, aimed at making it
-            easier for users to build automations in general, while maintaining
-            trust in this new technology.
+            I led design for a conversational way to build automations in
+            HubSpot. Customers describe what they need in plain language, and
+            HubSpot’s AI assistant, Breeze, asks follow-up questions, proposes a
+            plan for them to approve, and builds the automation with them in the
+            editor.
           </P>
-          <P>
-            This led to an increase of AI adoption, going from 45% of active
-            portals using AI to build their workflow to 75% after this change,
-            leading to 70% of all new automations being created with AI. This
-            was all done while maintaining an average CSAT of 73%.
+          <P as="div">
+            <ul>
+              <li>
+                <strong>45% → 75%</strong> of active portals (customer accounts)
+                using Breeze to build their automations
+              </li>
+              <li>
+                <strong>70%</strong> of all new automations built with Breeze
+              </li>
+              <li>
+                <strong>73% average CSAT</strong>, among the highest rated
+                Breeze tools in the product
+              </li>
+            </ul>
           </P>
         </TldrBanner>
       }
@@ -52,292 +64,241 @@ const WorkflowPlanModePage = () => (
     >
       <CaseStudySection title="Background">
         <P>
-          In 2026 the Automation Product Group at HubSpot was reimagining what
-          automation could look like inside of HubSpot. With the rise of AI and
-          agents we had an opportunity to expand what automation meant within
-          the product, encompassing both deterministic workflows and
-          non-deterministic agents.
+          In 2026, HubSpot’s Automation Product Group was rethinking what
+          automation could mean in the product. Alongside workflows, which
+          follow set rules, customers would be able to use AI agents, which
+          decide for themselves how to complete a task.
         </P>
         <P>
-          To support this, the team worked on Agent Hub, a brand new product
-          surface for customers to manage their fleet of automation within the
-          product as well as a new agentic automation builder to better
-          integrate some of the new capabilities.
+          To support this, the team worked on Agent Hub, a new place for
+          customers to manage all of their automation, and a new agentic builder
+          to go with it.
         </P>
       </CaseStudySection>
 
       <CaseStudySection title="Problem">
         <P>
-          One thing the team learned from our history with building the
-          Workflows tool was that automation takes some time for customers to
-          wrap their head around. While it led to great retention with our
-          customers, that initial activation was a crucial step that we’ve
-          worked to make easier. 
-        </P>
-        <P>
-          In designing our new agentic workflow builder for the Agent Hub
-          release, I had two main problems I wanted to solve for:  
+          Our history with the Workflows tool had taught us that automation
+          takes customers time to understand. It led to great retention, but
+          getting customers activated in the first place was the hard part. For
+          the new builder, I wanted to solve two problems:
         </P>
         <P as="div">
           <ol>
             <li>
-              How could we reduce the time it takes for customers to build out
-              and publish their automation, thus increasing activation?
+              <strong>Getting to a published automation faster.</strong> How
+              could we reduce the time it takes customers to build and publish,
+              and so increase activation?
             </li>
             <li>
-              With Agent Hub bridging traditional workflows and AI agents, users
-              faced a new dilemma: should this process be an automated rule, or
-              an autonomous agent? We needed a way to ensure we don’t add more
-              complexity and get the user to the right thing.
+              <strong>Choosing between a workflow and an agent.</strong> Agent
+              Hub brought the two together, which gave users a new decision:
+              should this process be an automated rule or an autonomous agent?
+              We needed to get them to the right one without adding complexity.
             </li>
           </ol>
         </P>
       </CaseStudySection>
 
-      <CaseStudySection title="Planning the automation">
+      <CaseStudySection title="Starting from plain language">
         <P>
-          To solve those problems, I started with a vision of customers being
-          able to get started from natural language, stating in plain language
-          what they wanted to build and end up with a fully functional
-          automation tailor made for their business.
+          I wanted customers to describe what they needed in their own words and
+          end up with a working automation tailored to their business. HubSpot
+          would work out whether that called for a workflow or an agent, so
+          users wouldn’t need to know the difference.
         </P>
 
+        <CaseStudyImage
+          src={agentHubOverview}
+          alt="Agent Hub overview page with featured HubSpot agents and a prompt box for building a custom agent or workflow, filled in with “follow up with leads who haven't responded in 5 days”"
+        />
+
         <P>
-          Whether the process they want to automate is best suited for an agent
-          or a standard workflow, we’d make sure HubSpot does the heavy lifting
-          to identify what makes the most sense to build.
+          I designed contextual entry points to Breeze in the Agent Hub
+          workspace. The user describes what they want to automate, and Breeze
+          opens a focused conversation to gather whatever else it needs before
+          building.
         </P>
 
-        <CaseStudyImage src={agentHubOverview} />
+        <CaseStudyImage
+          src={planFocusMode}
+          alt="Full-screen conversation where Breeze asks whether to follow up with all new leads or only leads the user owns, with options to pick from or type something else"
+        />
 
         <P>
-          The solution I went with was to have contextual entry points where
-          users could interact with HubSpot’s AI Assistant, Breeze, from the
-          Agent Hub workspace.
-        </P>
-
-        <P>
-          The user would be able to describe what they wanted to automate,
-          without any prior knowledge of what makes a workflow different from an
-          agent, and we’d launch a focused conversation to gather any additional
-          information necessary before going forward with the building step.
-        </P>
-
-        <CaseStudyImage src={planFocusMode} />
-
-        <P>
-          This initial conversation to gather info could easily get out of hand,
-          and I wanted to make sure we’d be able to balance completeness in
-          understanding the process the user wants to automate and speed to
-          deliver something of value to the user.
-        </P>
-
-        <P>
-          I ended up writing the skill to codify these instructions to Breeze,
-          ensuring it would ask tailored follow-up questions based on the
-          information the user has provided, and handing off to the various
-          automation generation tools once we had reached a certain threshold of
-          confidence of what should be built for the user.
+          That conversation could easily get out of hand. Breeze had to
+          understand the process fully, but it also had to deliver something
+          useful quickly. I wrote the skill that sets this balance: Breeze asks
+          follow-up questions based on what the user has already said, then
+          hands off to the generation tools once it is confident enough about
+          what to build.
         </P>
       </CaseStudySection>
 
       <CaseStudySection title="Designing for trust">
         <P>
-          One thing I had strong conviction for is that we didn’t want Breeze to
-          just go off and build whatever the user said at face value. Past
-          customer feedback has shown that a wide segment of users don’t feel
-          completely confident in their understanding of automation and are
-          looking for a thought partner to work with to help iron out their
-          ideas, rather than a one-shot automation generator.
+          I felt strongly that Breeze shouldn’t take a request at face value and
+          go off and build it. Past customer feedback showed that many users
+          aren’t fully confident in their understanding of automation. They
+          wanted a thought partner to help iron out their ideas, not a one-shot
+          generator.
         </P>
         <P>
-          My idea was to implement a planning phase for Breeze, where the user
-          can state the end goal for what they want to achieve and Breeze would
-          be able to dynamically follow-up to collect any missing information or
-          dig deeper into things that the user didn’t provide enough clarity on.
+          So I added a planning phase. Breeze follows up on anything missing or
+          unclear, then shows the user a plan card to review before anything is
+          created. The card had three jobs:
         </P>
-        <P>
-          Once Breeze was confident it had enough information, I wanted to give
-          the user a moment to review the plan before anything was created.
-          Looking at emerging patterns in this space, I designed a preview card
-          to highlight the core pieces to the automation.
-        </P>
-        <P>The goal of the preview card was to accomplish the following:</P>
-
         <P as="div">
           <ol>
             <li>
-              Ensure Breeze didn’t hallucinate anything, as that is a risk with
-              LLMs.
+              <strong>Catch mistakes early.</strong> LLMs can hallucinate, so
+              users see what Breeze intends to build before it builds it.
             </li>
             <li>
-              Allow the user to make refinements before anything is built. There
-              is much lower risk of the user abandoning the flow if they have a
-              chance to make updates here rather than have to start completely
-              over once something is built.
+              <strong>Make changes easy.</strong> Users are less likely to
+              abandon the flow if they can refine a plan than if they have to
+              start over once something is built.
             </li>
             <li>
-              Build trust with the user by clearly stating what Breeze would and
-              wouldn’t do.
+              <strong>Set expectations.</strong> The card states clearly what
+              Breeze will and won’t do.
             </li>
           </ol>
         </P>
 
-        <CaseStudyImage src={planCardImg} />
+        <CaseStudyImage
+          src={planCardImg}
+          alt="Plan card from Breeze outlining a lead follow-up workflow in three numbered steps, with buttons to approve and build or refine"
+        />
 
         <P>
-          To ensure we conveyed the right information in the plan card, I
-          created a framework for what information to present and how it should
-          be organized, making note to clearly highlight what the AI was doing
-          for the user and what they’d still have control over.
+          I created a framework for what the card should include and how to
+          organize it, separating what the AI was doing from what the user still
+          controlled.
         </P>
 
-        <CaseStudyImage src={planCardFramework} />
+        <CaseStudyImage
+          src={planCardFramework}
+          alt="Framework for plan cards, with written content rules, an annotated example card, and a comparison of cards for a standalone workflow, an existing agent, and a new agent"
+        />
 
         <P>
-          I gave this framework as well as example scenarios, consisting of a
-          chat conversation that led to a specific plan card, to my engineering
-          team to use to build the skill Breeze would use to generate this plan
-          card UI.
+          I paired the framework with example scenarios, each showing a
+          conversation and the plan card it should lead to. My engineering team
+          used both to build the skill that generates the card. Because the
+          scenarios covered both very simple and very complex automations, they
+          also helped us set limits on what the card should show.
         </P>
 
-        <P>
-          The example scenarios were very useful in helping establish the limits
-          of what we want to show on the plan card, for both ends of the
-          extremes for how complex an automation could be.
-        </P>
-
-        <CaseStudyImage src={exampelScenarios} />
+        <CaseStudyImage
+          src={exampelScenarios}
+          alt="Four example scenarios, from a large, complex workflow to one with only a trigger set, each pairing a conversation with the plan card it should generate"
+        />
 
         <P>
-          This trust building step was something I felt was very important to
-          the success of this solution. While a large number of customers in our
-          beta were very experienced with agents and similar AI generation
-          tools, this is still a new technology that our greater customer base
-          is still adopting. Being able to trust this process would make it more
-          likely for the user to use this feature again and adopt more of our AI
-          products within HubSpot.
+          This step mattered most for the customers still to come. Many of our
+          beta customers already had experience with agents and AI generation
+          tools, but our wider customer base was still adopting them. If they
+          could trust this process, they would be more likely to use it again
+          and to try more of HubSpot’s AI products.
         </P>
       </CaseStudySection>
 
-      <CaseStudySection title="Bringing the customer along the building process">
+      <CaseStudySection title="Building alongside the user">
         <P>
-          I felt it was important we didn’t abandon the user once we built that
-          first version of the automation for them. I knew testing is an
-          important piece both to users trusting what Breeze built as well as
-          ensuring they accounted for all possible scenarios they’d expect, so I
-          wanted to design an experience that allows for that continual
+          I didn’t want to abandon the user once the first version was built.
+          Testing helps them trust what Breeze made and check that it covers
+          every scenario they expect, so the experience had to support continued
           refinement.
         </P>
         <P>
-          To account for this, I brought the user directly into the editor
-          canvas with the conversation thread still active while their
-          automation was being built in front of them. This was to help the user
-          orient themselves in the new builder, being able to identify where
-          their conversation left off and to expect to be able to continue
-          working with Breeze in this new space.
+          I brought the user straight into the editor canvas, with the
+          conversation still open, while their automation was built in front of
+          them. They could see where the conversation had left off and that they
+          could keep working with Breeze in the new space.
         </P>
 
-        <CaseStudyImage src={interactiveDrag} />
+        <CaseStudyImage
+          src={planTransitionBuilder}
+          alt="Workflow editor loading on the right while the Breeze conversation stays open on the left, showing the approved plan and a “Building the workflow” status"
+        />
 
         <P>
-          Once Breeze was done and the automation was built out for them, we
-          suggested additional actions the user could take. We offered a nudge
-          for the user to test their automation, giving them a chance to check
-          our work and build trust with Breeze, as well as an option to publish
-          their automation if everything looked good (for the more simple
-          automations).
+          When the build finished, Breeze suggested what to do next: test the
+          automation or, for simpler ones, publish it. Users could do both from
+          the canvas themselves. Putting these actions in the conversation
+          guided them toward an active automation, and showed them that Breeze
+          could help with refining as well as planning.
         </P>
 
-        <CaseStudyImage src={planFollowUp} />
-
-        <P>
-          The user would be able to still do all of these things while in the
-          canvas on their own, but by surfacing these quick actions within the
-          Breeze conversation UI we helped guide the user to their desired end
-          result of an active automation as well as helped them discover they
-          could continue to use Breeze to refine their automation, rather than
-          it just being an up front planning experience.  
-        </P>
+        <CaseStudyImage
+          src={planFollowUp}
+          alt="Finished three-step workflow on the canvas, with Breeze offering to add an action or test the workflow"
+        />
       </CaseStudySection>
 
-      <CaseStudySection title="Canvas interactions">
+      <CaseStudySection title="Editing with Breeze on the canvas">
         <P>
-          As a final step to polish this experience, I designed some new
-          interactions within the workflow canvas to aid in the utilization of
-          Breeze and conversational building.
+          Spatial references are hard in a conversational UI. “Move that action
+          after the other one” is ambiguous when a workflow uses the same action
+          several times, so users end up typing much more to be understood.
         </P>
         <P>
-          Specificity is something that can be challenging in conversational UIs
-          — users usually struggle with spatial reference ("Move that action
-          after the other one"), especially when a workflow features multiple
-          instances of the same action. Users often need to type a lot more to
-          ensure the AI has enough information to know what you are referring
-          to.
-        </P>
-        <P>
-          To simplify this I wanted the drag selection on the canvas to be
-          passed to Breeze as additional context with the message, providing
-          more accuracy with what the user wants to modify with less work on
-          their part.
+          I designed drag selection on the canvas to give Breeze that context
+          instead.
         </P>
 
-        <CaseStudyImage src={interactiveDrag} />
+        <CaseStudyImage
+          src={interactiveDrag}
+          alt="Dragging a selection box around the “Send email” and “Start workflow” actions on the workflow canvas"
+        />
 
         <P>
-          When a user would make a selection, we’d signify in the Breeze sidebar
-          that their selection was being passed alongside their message, denoted
-          through the top reference block added to the text box.
-        </P>
-        <P>
-          This would free up how much text the user would have to write in order
-          to accurately describe what they wanted to do with the selection.
+          The selected actions appear in a reference block at the top of the
+          message box. Users can see exactly what they are sending, and have
+          less to write.
         </P>
 
-        <CaseStudyImage src={interactiveContext} />
-
-        <P>
-          When the user sent their message over to have Breeze work on it, I had
-          the canvas nodes update to an animated loading state, to help signal
-          to the user that their task was being worked on.
-        </P>
-
-        <CaseStudyImage src={interactiveLoaderNode} />
+        <CaseStudyImage
+          src={interactiveContext}
+          alt="Two selected actions on the canvas, referenced by name at the top of the Breeze message box above a request to change them"
+        />
 
         <P>
-          Finally, once updates were made on the canvas, we’d have Breeze
-          reiterate what it did, to help provide some clarity in case a large
-          amount of the workflow was edited, or if the user missed the loading
-          state.
+          Once the message is sent, the selected actions switch to an animated
+          loading state to show that Breeze is working on them.
         </P>
+
+        <CaseStudyImage
+          src={interactiveLoaderNode}
+          alt="The two selected actions replaced by pink loading placeholders on the canvas while Breeze is thinking"
+        />
 
         <P>
-          To reinforce this conversational building pattern, I designed for
-          Breeze to close its message by letting the user know it could assist
-          with any other updates or revisions they’d want to make.
+          Breeze then summarizes what it changed, in case the edit was large or
+          the user missed the loading state, and offers to help with further
+          revisions.
         </P>
 
-        <CaseStudyImage src={interactiveCreated} />
+        <CaseStudyImage
+          src={interactiveCreated}
+          alt="Updated workflow that branches on whether the email was opened within 7 days, with a summary of the changes from Breeze"
+        />
       </CaseStudySection>
 
       <CaseStudySection title="Impact">
         <P>
-          The end result was a notable shift in how customers were building
-          their new automations. Prior to this work we saw around 45% of active
-          portals using Breeze to build their automations. After, this increased
-          to{' '}
-          <strong>
-            75% of active portals using Breeze to build their automation
-          </strong>
-          , with around{' '}
+          Customers changed how they build new automations. Before this work,
+          around 45% of active portals used Breeze to build their automations.
+          Afterward, that rose to <strong>75% of active portals</strong>, with
+          around{' '}
           <strong>70% of all new automations being built with Breeze</strong>.
         </P>
         <P>
-          Qualitatively, I heard customers say how much easier this made it to
-          build workflows and how much time it saved them. Our CSAT data backed
-          up these responses we saw, with our workflow generation tools in
-          Breeze maintaining a <strong>73% CSAT on average</strong>, being some
-          of the highest rated Breeze tools across the product.
+          Customers told me how much easier it was to build workflows and how
+          much time it saved them. The CSAT data agreed: our workflow generation
+          tools in Breeze maintained a <strong>73% average CSAT</strong>, among
+          the highest rated Breeze tools across the product.
         </P>
       </CaseStudySection>
     </CaseStudyBody>
