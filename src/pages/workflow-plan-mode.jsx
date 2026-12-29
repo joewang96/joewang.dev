@@ -15,6 +15,7 @@ import heroImg from '../images/plan-mode/PlanModeHero.png';
 import planCardImg from '../images/plan-mode/planmode-3.png';
 import agentHubOverview from '../images/plan-mode/planmode-1.png';
 import planFocusMode from '../images/plan-mode/planmode-2.png';
+import skillLogicFlow from '../images/plan-mode/BA_Skill_Flow_Logic.png';
 import planCardFramework from '../images/plan-mode/plan-card-framework-stacked.png';
 import exampelScenarios from '../images/plan-mode/PlanCard_ExampleScenarios.png';
 import planFollowUp from '../images/plan-mode/planmode-followup.png';
@@ -124,14 +125,56 @@ const WorkflowPlanModePage = () => (
           src={planFocusMode}
           alt="Full-screen conversation where Breeze asks whether to follow up with all new leads or only leads the user owns, with options to pick from or type something else"
         />
+      </CaseStudySection>
+
+      <CaseStudySection title="Outlining the decision flow">
+        <P>
+          The main decision Breeze needs to make is what type of asset to build
+          to automate the user’s given process. There were three outcomes Breeze
+          could choose from:
+        </P>
+
+        <P as="div">
+          <ol>
+            <li>
+              <strong>Deterministic workflow:</strong> a pre-defined set of
+              actions that will be executed as configured.
+            </li>
+            <li>
+              <strong>Custom agent:</strong> chooses what to do to accomplish
+              the task defined by its instructions, best when adaptability and
+              reasoning is needed.
+            </li>
+            <li>
+              <strong>“Agentic workflow”:</strong> allows for distinct sections
+              of agentic reasoning by calling an agent as an action in its flow.
+            </li>
+          </ol>
+        </P>
 
         <P>
-          That conversation could easily get out of hand. Breeze had to
-          understand the process fully, but it also had to deliver something
-          useful quickly. I wrote the skill that sets this balance: Breeze asks
-          follow-up questions based on what the user has already said, then
-          hands off to the generation tools once it is confident enough about
-          what to build.
+          Breeze had to understand the user’s process fully to determine the
+          best fit, while at the same had to deliver something useful quickly or
+          risk users abandoning the task.
+        </P>
+        <P>
+          I wrote a skill to set this balance some and guide the conversation
+          towards that end goal: Breeze asks follow-up questions based on what
+          the user has already said, then hands off to the generation tools once
+          it is confident enough about what to build.
+        </P>
+
+        <CaseStudyImage
+          src={skillLogicFlow}
+          alt="User flow and logic diagram for Breeze Assistant's conversation. Outlines the logic that goes into deciding between a workflow and an agent, and shows how Breeze will ask follow-up questions to determine best fit."
+        />
+
+        <P>
+          Writing the skill directly allowed my team to move much more quickly
+          on this work, as I was able to directly apply my UX perspective to
+          shape the actual behavior and flow of the conversation. This logic
+          flow also allowed us to have a more tailored building experience once
+          that decision of what type of automation to build was decided.
         </P>
       </CaseStudySection>
 
