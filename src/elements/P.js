@@ -11,12 +11,6 @@ const P = styled.p`
   font-weight: 400;
   color: ${COLORS.TEXT_SUBTLE};
 
-  /*
-  & + & {
-    margin-top: 16px;
-  }
-  */
-
   @media (max-width: ${SIZES.BREAK_SM}) {
     font-size: 16px;
   }

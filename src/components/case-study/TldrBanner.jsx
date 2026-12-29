@@ -16,7 +16,7 @@ const Body = styled.div`
   }
 
   ${P} + ${P} {
-    margin-top: 8px;
+    margin-top: 12px;
   }
 `;
 
