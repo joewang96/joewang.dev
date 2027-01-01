@@ -1,22 +1,26 @@
 import React from 'react';
 import styled from 'styled-components';
 
-import { COLORS, SIZES } from '../../tokens';
+import { COLORS, FONT_SIZE, FONT_WEIGHT, SIZES } from '../../tokens';
 import P from '../../elements/P';
 
 const Header = styled(P)`
   color: ${COLORS.TEXT};
-  font-weight: 600;
+  font-weight: ${FONT_WEIGHT.BOLD};
 `;
 
 const Body = styled.div`
   /* TODO: add breakpoint smaller size */
   & ${P} {
-    font-size: 16px;
+    font-size: ${FONT_SIZE.BODY};
   }
 
   ${P} + ${P} {
     margin-top: 12px;
+  }
+
+  && li + li {
+    margin-top: 8px;
   }
 `;
 

@@ -1,14 +1,21 @@
 import styled from 'styled-components';
 
-import { COLORS, FONTS, FONT_SIZE, SIZES } from '../tokens';
+import {
+  COLORS,
+  FONTS,
+  FONT_SIZE,
+  FONT_WEIGHT,
+  LINE_HEIGHT,
+  SIZES,
+} from '../tokens';
 
 const P = styled.p`
   font-family: ${FONTS.SANS};
   font-size: ${FONT_SIZE.BODY};
   font-optical-sizing: auto;
   font-style: normal;
-  line-height: 150%;
-  font-weight: 400;
+  line-height: ${LINE_HEIGHT.PARAGRAPH};
+  font-weight: ${FONT_WEIGHT.DEFAULT};
   color: ${COLORS.TEXT_SUBTLE};
 
   @media (max-width: ${SIZES.BREAK_SM}) {
@@ -17,7 +24,7 @@ const P = styled.p`
 
   && strong {
     color: ${COLORS.TEXT};
-    font-weight: 600;
+    font-weight: ${FONT_WEIGHT.BOLD};
   }
 
   && ol,

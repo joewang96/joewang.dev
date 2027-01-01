@@ -2,7 +2,7 @@ import React from 'react';
 import styled from 'styled-components';
 import P from '../elements/P';
 import Link from './Link';
-import { COLORS, SIZES } from '../tokens';
+import { COLORS, FONT_WEIGHT, SIZES } from '../tokens';
 
 const ProjectImage = styled.div`
   width: 160px;
@@ -25,17 +25,12 @@ const ProjectTitle = styled(P)`
   margin: 0;
   margin-bottom: 8px;
 
-  font-weight: 600;
+  font-weight: ${FONT_WEIGHT.BOLD};
   color: ${COLORS.TEXT};
 `;
 
 const ProjectDescription = styled(P)`
   margin: 0;
-  font-size: 16px;
-
-  @media (max-width: ${SIZES.BREAK_SM}) {
-    font-size: 14px;
-  }
 `;
 
 const ProjectInfo = styled.div`

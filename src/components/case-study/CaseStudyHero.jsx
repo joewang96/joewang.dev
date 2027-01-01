@@ -15,7 +15,7 @@ const Wrapper = styled.div`
   /* Linking to the intro scrolls to the very top of the page */
   scroll-margin-top: 200px;
   outline: none;
-  margin-top: 73px;
+  margin-top: ${SIZES.HERO_TOP_SPACE};
 
   width: 100%;
   display: flex;

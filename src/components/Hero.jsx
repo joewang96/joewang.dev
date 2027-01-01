@@ -4,7 +4,6 @@ import styled from 'styled-components';
 import ButtonLink from './ButtonLink';
 import H1 from '../elements/H1';
 import P from '../elements/P';
-import ItalicSubtitle from '../elements/ItalicSubtitle';
 import EmailButton from './EmailButton';
 
 import { PATHS, SIZES } from '../tokens';
@@ -30,7 +29,7 @@ const ActionContainer = styled.div`
 
 const Wrapper = styled.div`
   position: relative;
-  margin-top: 73px;
+  margin-top: ${SIZES.HERO_TOP_SPACE};
 
   width: 100%;
   display: flex;
@@ -50,19 +49,20 @@ const Wrapper = styled.div`
 const Hero = () => (
   <Wrapper>
     <TitleContainer>
-      <H1>Joe Wang</H1>
-      <ItalicSubtitle>Senior Product Designer</ItalicSubtitle>
+      <H1>
+        I <i>design</i> and <i>build</i> products for complex, technical
+        systems.
+      </H1>
     </TitleContainer>
     <Body>
       <P>
-        I'm a product designer and former senior software engineer who turns
-        complex systems into simple, easy to use experiences.
+        I work across the full design process, from user research and product
+        strategy to prototyping in code and final interactions.
       </P>
       <P>
-        With 6+ years working across B2B workflow automation, agentic systems,
-        developer tooling, and design systems I bridge design and engineering by
-        prototyping in real code with AI and enjoy working closely with
-        cross-functional partners.
+        At HubSpot, my focus was workflow automation, AI agents, and developer
+        tooling. I started out as a software engineer, so I design with a close
+        understanding of how products get built.
       </P>
     </Body>
     <ActionContainer>

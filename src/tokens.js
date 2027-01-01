@@ -7,7 +7,7 @@ export const COLORS = {
 
   // Text
   TEXT: '#EEF1F8',
-  TEXT_SUBTLE: '#A3AEC4',
+  TEXT_SUBTLE: '#C2C9D9',
   ACCENT: '#8FB4FF',
 
   // Borders
@@ -40,6 +40,8 @@ export const SIZES = {
 
   // Smaller buttons need slightly less border radius to look optically similar to larger cards
   BORDER_RADIUS_SM: '6px',
+
+  HERO_TOP_SPACE: '80px',
 };
 
 export const FONTS = {
@@ -48,10 +50,21 @@ export const FONTS = {
   MONO: "'DM Mono', monospace",
 };
 
+export const FONT_WEIGHT = {
+  BOLD: 700,
+  DEFAULT: 400,
+  SEMIBOLD: 600,
+};
+
+export const LINE_HEIGHT = {
+  PARAGRAPH: 1.6,
+  HEADING: 1.15,
+};
+
 export const FONT_SIZE = {
   TITLE: '60px',
   SUBTITLE: '44px',
-  SECTION_HEAD: '44px',
+  SECTION_HEAD: '48px',
   BODY: '18px',
   SM: '16px',
   XS: '14px',

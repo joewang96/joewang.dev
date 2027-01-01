@@ -1,11 +1,19 @@
 import styled from 'styled-components';
 
-import { COLORS, FONTS, FONT_SIZE, SIZES } from '../tokens';
+import {
+  COLORS,
+  FONTS,
+  FONT_SIZE,
+  FONT_WEIGHT,
+  LINE_HEIGHT,
+  SIZES,
+} from '../tokens';
 
 const H2 = styled.h2`
   font-family: ${FONTS.SERIF};
   font-size: ${FONT_SIZE.SECTION_HEAD};
-  font-weight: normal;
+  font-weight: ${FONT_WEIGHT.DEFAULT};
+  line-height: ${LINE_HEIGHT.HEADING};
   color: ${COLORS.TEXT};
   margin-bottom: 32px;
 
