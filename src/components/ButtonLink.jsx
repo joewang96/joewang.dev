@@ -24,7 +24,8 @@ const Link = styled.a`
   border-radius: ${SIZES.BORDER_RADIUS_SM};
   transition: all 200ms ease-in-out;
 
-  &:hover {
+  &:hover,
+  &:focus-visible {
     color: ${COLORS.TEXT};
     background: ${COLORS.SURFACE_HOVER};
     border-color: ${COLORS.BORDER_HOVER};

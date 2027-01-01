@@ -4,6 +4,8 @@ import styled from 'styled-components';
 import Lightbox from './Lightbox';
 import { COLORS } from '../../tokens';
 
+const IMAGE_ZOOM = 1.03;
+
 export const Image = styled.img`
   display: block;
   width: 100%;
@@ -26,10 +28,14 @@ const OpenButton = styled.button`
     transition: transform 300ms ease-out;
   }
 
+  &:focus-visible ${Image} {
+    transform: scale(${IMAGE_ZOOM});
+  }
+
   /* Touch screens can leave the hover style stuck on after a tap */
   @media (hover: hover) {
     &:hover ${Image} {
-      transform: scale(1.03);
+      transform: scale(${IMAGE_ZOOM});
     }
   }
 

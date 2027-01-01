@@ -77,7 +77,8 @@ const Nav = styled.nav`
     transition: color 200ms ease-in-out;
   }
 
-  a:hover {
+  a:hover,
+  a:focus-visible {
     color: ${COLORS.TEXT};
   }
 `;
