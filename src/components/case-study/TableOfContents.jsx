@@ -72,6 +72,7 @@ const Item = styled(Link)`
   }
 
   &:hover,
+  &:focus-visible,
   &[aria-current] {
     color: ${COLORS.TEXT};
   }

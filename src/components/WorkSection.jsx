@@ -3,7 +3,7 @@ import styled from 'styled-components';
 import H2 from '../elements/H2';
 import P from '../elements/P';
 import hubspotIcon from '../images/hubspotIcon.svg';
-import { COLORS, FONTS, FONT_SIZE, SIZES } from '../tokens';
+import { COLORS, FONTS, FONT_SIZE, FONT_WEIGHT, SIZES } from '../tokens';
 
 const Wrapper = styled.div``;
 
@@ -26,8 +26,7 @@ const JobWrapper = styled.div`
 
 const JobTitle = styled(P)`
   margin: 0;
-  line-height: 140%;
-  font-weight: 600;
+  font-weight: ${FONT_WEIGHT.BOLD};
   color: ${COLORS.TEXT};
 `;
 
@@ -36,14 +35,13 @@ const Company = styled(P)`
   align-items: center;
   gap: 8px;
   margin: 0;
-  line-height: 140%;
 `;
 
 const PositionContainer = styled.div`
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
 `;
 
 const Year = styled.span`

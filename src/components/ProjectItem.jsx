@@ -2,18 +2,36 @@ import React from 'react';
 import styled from 'styled-components';
 import P from '../elements/P';
 import Link from './Link';
-import { COLORS, SIZES } from '../tokens';
+import { COLORS, FONT_SIZE, FONT_WEIGHT, SIZES } from '../tokens';
+
+// Scale looks different at the smaller image size, so scale ratio is
+// increased compared to the case study image component.
+const IMAGE_ZOOM = 1.055;
 
 const ProjectImage = styled.div`
   width: 160px;
   height: 120px;
-  border-radius: 4px;
-
-  background-size: ${({ $imageSize }) => $imageSize || 'cover'};
-  background-position: center;
-  background-repeat: no-repeat;
-  background-image: url('${({ $imageSrc }) => $imageSrc}');
+  border-radius: ${SIZES.BORDER_RADIUS_SM};
   background-color: ${COLORS.IMG_BG};
+  /* The image zooms inside its frame, so nothing around it moves */
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    display: block;
+    height: 100%;
+    background-size: ${({ $imageSize }) => $imageSize || 'cover'};
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url('${({ $imageSrc }) => $imageSrc}');
+    transition: transform 300ms ease-out;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &::before {
+      transition: none;
+    }
+  }
 
   @media (max-width: ${SIZES.BREAK_XS}) {
     width: 100%;
@@ -23,19 +41,16 @@ const ProjectImage = styled.div`
 
 const ProjectTitle = styled(P)`
   margin: 0;
-  margin-bottom: 8px;
+  margin-bottom: 4px;
 
-  font-weight: 600;
+  font-weight: ${FONT_WEIGHT.BOLD};
   color: ${COLORS.TEXT};
 `;
 
 const ProjectDescription = styled(P)`
   margin: 0;
-  font-size: 16px;
 
-  @media (max-width: ${SIZES.BREAK_SM}) {
-    font-size: 14px;
-  }
+  font-size: ${FONT_SIZE.SM};
 `;
 
 const ProjectInfo = styled.div`
@@ -53,8 +68,10 @@ const ProjectTile = styled(Link)`
   padding: 12px 16px;
   background-color: ${COLORS.SURFACE};
   border: 1px solid ${COLORS.BORDER};
-  border-radius: 8px;
-  transition: all 200ms ease-in-out;
+  border-radius: ${SIZES.BORDER_RADIUS};
+  transition:
+    background-color 200ms ease-in-out,
+    border-color 200ms ease-in-out;
 
   @media (max-width: ${SIZES.BREAK_XS}) {
     flex-direction: column-reverse;
@@ -63,9 +80,21 @@ const ProjectTile = styled(Link)`
     align-items: initial;
   }
 
-  &:hover {
+  &:hover,
+  &:focus-visible {
     border-color: ${COLORS.BORDER_HOVER} !important;
     background-color: ${COLORS.SURFACE_HOVER};
+  }
+
+  &:focus-visible ${ProjectImage}::before {
+    transform: scale(${IMAGE_ZOOM});
+  }
+
+  /* Touch screens can leave the hover style stuck on after a tap */
+  @media (hover: hover) {
+    &:hover ${ProjectImage}::before {
+      transform: scale(${IMAGE_ZOOM});
+    }
   }
 `;
 

@@ -32,7 +32,7 @@ const WorkflowPlanModePage = () => (
       title={PROJECTS[0].title}
       role="Lead product designer"
       timeframe="April 2026 - September 2026"
-      tags="Interaction design, conversational design, AI prototyping, 0 → 1"
+      tags="Interaction design, conversational design, AI prototyping, AI skill creation"
       image={heroImg}
       imageAlt="Breeze Assistant chat asking for help building a workflow, beside a workflow canvas where a pre-lead qualification agent has been added as a step"
       bannerSlot={
