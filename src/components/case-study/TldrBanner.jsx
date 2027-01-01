@@ -34,7 +34,7 @@ const Wrapper = styled.div`
 
   padding: 16px 20px;
   border: 1px solid ${COLORS.ACCENT};
-  border-radius: ${SIZES.BORDER_RADIUS};
+  border-radius: ${SIZES.BORDER_RADIUS_SM};
 `;
 
 class TldrBanner extends React.Component {

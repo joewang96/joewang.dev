@@ -11,7 +11,7 @@ const IMAGE_ZOOM = 1.055;
 const ProjectImage = styled.div`
   width: 160px;
   height: 120px;
-  border-radius: 4px;
+  border-radius: ${SIZES.BORDER_RADIUS_SM};
   background-color: ${COLORS.IMG_BG};
   /* The image zooms inside its frame, so nothing around it moves */
   overflow: hidden;
@@ -68,7 +68,7 @@ const ProjectTile = styled(Link)`
   padding: 12px 16px;
   background-color: ${COLORS.SURFACE};
   border: 1px solid ${COLORS.BORDER};
-  border-radius: 8px;
+  border-radius: ${SIZES.BORDER_RADIUS};
   transition:
     background-color 200ms ease-in-out,
     border-color 200ms ease-in-out;

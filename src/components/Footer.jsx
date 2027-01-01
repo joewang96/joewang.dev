@@ -3,7 +3,8 @@ import React from 'react';
 import styled from 'styled-components';
 import { gridLine } from '../elements/gridBackground';
 import P from '../elements/P';
-import { FONTS, FONT_SIZE, SIZES } from '../tokens';
+import { COLORS, FONTS, FONT_SIZE, SIZES } from '../tokens';
+import { MapPinIcon } from '@phosphor-icons/react';
 
 // The sides match the page header. Each page sets its own space above the footer, so
 // the next case study grid can end right on the top border.
@@ -27,9 +28,17 @@ const StyledFooter = styled.footer`
 
 const FooterText = styled(P)`
   && {
-    font-size: ${FONT_SIZE.XS};
+    font-size: ${FONT_SIZE.SM};
   }
   font-family: ${FONTS.MONO};
+  vertical-align: center;
+`;
+
+const TextIconWrapper = styled.div`
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
 `;
 
 // The HTML is prerendered, so its year can be older than the visitor's. Update it
@@ -50,7 +59,10 @@ const Footer = () => (
     <FooterText>
       &copy; <CurrentYear /> Joseph Wang
     </FooterText>
-    <FooterText>Made in Fairfax, VA</FooterText>
+    <TextIconWrapper>
+      <MapPinIcon size="14" color={COLORS.TEXT_SUBTLE} />
+      <FooterText>Fairfax, VA</FooterText>
+    </TextIconWrapper>
   </StyledFooter>
 );
 

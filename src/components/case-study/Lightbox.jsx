@@ -56,13 +56,13 @@ const ZoomButton = styled.button`
   flex-shrink: 0;
   margin: auto;
   border: none;
-  border-radius: 8px;
+  border-radius: ${SIZES.BORDER_RADIUS};
   background: ${COLORS.IMG_BG};
   cursor: ${({ $isZoomed }) => ($isZoomed ? 'zoom-out' : 'zoom-in')};
 
   img {
     display: block;
-    border-radius: 8px;
+    border-radius: ${SIZES.BORDER_RADIUS};
   }
 `;
 
@@ -80,7 +80,7 @@ const CloseButton = styled.button`
   color: ${COLORS.TEXT};
   background: ${COLORS.SURFACE};
   border: 1px solid ${COLORS.BORDER};
-  border-radius: ${SIZES.BORDER_RADIUS};
+  border-radius: ${SIZES.BORDER_RADIUS_FULL};
   transition:
     background-color 200ms ease-in-out,
     border-color 200ms ease-in-out;

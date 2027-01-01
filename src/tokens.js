@@ -36,10 +36,12 @@ export const SIZES = {
   // Space above a section after jumping to it, leaving room for the sticky nav
   SCROLL_MARGIN: '92px',
 
-  BORDER_RADIUS: '8px',
+  BORDER_RADIUS: '12px',
 
   // Smaller buttons need slightly less border radius to look optically similar to larger cards
-  BORDER_RADIUS_SM: '6px',
+  BORDER_RADIUS_SM: '8px',
+
+  BORDER_RADIUS_FULL: '1000px',
 
   HERO_TOP_SPACE: '80px',
 };
