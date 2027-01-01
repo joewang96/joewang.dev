@@ -22,7 +22,9 @@ const Button = styled.button`
   font-family: ${FONTS.MONO};
   border: 1px solid ${COLORS.BORDER};
   border-radius: ${SIZES.BORDER_RADIUS_SM};
-  transition: all 200ms ease-in-out;
+  transition:
+    background-color 200ms ease-in-out,
+    border-color 200ms ease-in-out;
 
   &:hover,
   &:focus-visible {

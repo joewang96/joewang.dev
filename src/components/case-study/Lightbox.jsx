@@ -81,7 +81,9 @@ const CloseButton = styled.button`
   background: ${COLORS.SURFACE};
   border: 1px solid ${COLORS.BORDER};
   border-radius: ${SIZES.BORDER_RADIUS};
-  transition: all 200ms ease-in-out;
+  transition:
+    background-color 200ms ease-in-out,
+    border-color 200ms ease-in-out;
 
   &:hover,
   &:focus-visible {

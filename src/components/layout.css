@@ -31,3 +31,11 @@ button {
   padding: 0;
   margin: 0;
 }
+
+/* :where() lets component styles win, like their own border-radius or outline: none */
+:where(:focus-visible) {
+  /* JS color token isn't available to use here, aligns with COLORS.ACCENT */
+  outline: 2px solid #8fb4ff;
+  outline-offset: 4px;
+  border-radius: 6px;
+}

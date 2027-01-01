@@ -2,7 +2,7 @@ import React from 'react';
 import styled from 'styled-components';
 import P from '../elements/P';
 import Link from './Link';
-import { COLORS, FONT_WEIGHT, SIZES } from '../tokens';
+import { COLORS, FONT_SIZE, FONT_WEIGHT, SIZES } from '../tokens';
 
 // Scale looks different at the smaller image size, so scale ratio is
 // increased compared to the case study image component.
@@ -41,7 +41,7 @@ const ProjectImage = styled.div`
 
 const ProjectTitle = styled(P)`
   margin: 0;
-  margin-bottom: 8px;
+  margin-bottom: 4px;
 
   font-weight: ${FONT_WEIGHT.BOLD};
   color: ${COLORS.TEXT};
@@ -49,6 +49,8 @@ const ProjectTitle = styled(P)`
 
 const ProjectDescription = styled(P)`
   margin: 0;
+
+  font-size: ${FONT_SIZE.SM};
 `;
 
 const ProjectInfo = styled.div`
@@ -67,7 +69,9 @@ const ProjectTile = styled(Link)`
   background-color: ${COLORS.SURFACE};
   border: 1px solid ${COLORS.BORDER};
   border-radius: 8px;
-  transition: all 200ms ease-in-out;
+  transition:
+    background-color 200ms ease-in-out,
+    border-color 200ms ease-in-out;
 
   @media (max-width: ${SIZES.BREAK_XS}) {
     flex-direction: column-reverse;
