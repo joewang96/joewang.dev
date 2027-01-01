@@ -56,13 +56,18 @@ const Hero = () => (
     </TitleContainer>
     <Body>
       <P>
-        I work across the full design process, from user research and product
-        strategy to prototyping in code and final interactions.
+        At{' '}
+        <a href="https://www.hubspot.com" target="_blank">
+          HubSpot
+        </a>
+        , I led design work for B2B workflow automation, internal developer
+        tooling, and human-AI interactions. Before that, I helped build and
+        maintain HubSpot’s design system as a senior software engineer.
       </P>
       <P>
-        At HubSpot, my focus was workflow automation, AI agents, and developer
-        tooling. I started out as a software engineer, so I design with a close
-        understanding of how products get built.
+        I work comfortably across the full product design spectrum, from product
+        strategy and user research to interaction design and prototyping in
+        code.
       </P>
     </Body>
     <ActionContainer>

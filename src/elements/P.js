@@ -40,6 +40,18 @@ const P = styled.p`
   && li + li {
     margin-top: 12px;
   }
+
+  && a {
+    color: ${COLORS.TEXT_SUBTLE};
+    text-underline-offset: 4px;
+    text-decoration: underline dashed 1px;
+    transition: color 200ms ease-in-out;
+
+    &:hover,
+    &:focus {
+      color: ${COLORS.TEXT};
+    }
+  }
 `;
 
 export default P;
