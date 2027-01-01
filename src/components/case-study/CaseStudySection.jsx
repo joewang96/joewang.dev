@@ -13,20 +13,21 @@ export const getSectionId = (title) =>
 const Wrapper = styled.section`
   display: flex;
   flex-direction: column;
-  gap: 24px;
   scroll-margin-top: ${SIZES.SCROLL_MARGIN};
   outline: none;
+`;
 
-  && * {
-    margin: 0px;
-  }
+const ContentWrapper = styled.div`
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 `;
 
 // The title is also used for the table of contents
 const CaseStudySection = ({ title, children }) => (
   <Wrapper id={getSectionId(title)} tabIndex={-1}>
     <H2>{title}</H2>
-    {children}
+    <ContentWrapper>{children}</ContentWrapper>
   </Wrapper>
 );
 
